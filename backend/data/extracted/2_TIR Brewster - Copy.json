@@ -1,0 +1,103 @@
+{
+  "doc_name": "2_TIR Brewster - Copy.pdf",
+  "total_pages": 16,
+  "extracted_pages_count": 16,
+  "pages": [
+    {
+      "doc_name": "2_TIR Brewster - Copy.pdf",
+      "page_number": 1,
+      "char_count": 93,
+      "text": "Today’s Outline 8. Reflection and Transmission • total internal reflection & Brewster angle 1"
+    },
+    {
+      "doc_name": "2_TIR Brewster - Copy.pdf",
+      "page_number": 2,
+      "char_count": 247,
+      "text": "Lecture Plan Vectors Electrostatics Magnetostatics Time Varying Fields Transmission Lines Plane Waves Reflection and Transmission Reflection at Normal Incidence, Reflection at Oblique Incidence Total Internal Reflection & Brewster Angle Antennas 2"
+    },
+    {
+      "doc_name": "2_TIR Brewster - Copy.pdf",
+      "page_number": 3,
+      "char_count": 542,
+      "text": "Fresnel coefficients 3 There are several important consequences of Fresnel theory, not immediately obvious from the formulae. TM (parallel): TE (normal): x z y Ei Hi ni Et Ht nt Er Hr nr γ1, η1 θi θr θt γ2, η2 x z y Ei Hi ni Et Ht nt Er Hr nr γ1,η1 θi θr θt γ2,η2 qi =qr g1sinqi = g2 sinqt law of reflection: law of refraction: GTM = E0r E0i = h2 cosqt -h1cosqi h2 cosqt +h1cosqi tTE = E0t E0i = 2h2 cosqi h2 cosqi +h1cosqt GTE = E0r E0i = h2 cosqi -h1cosqt h2 cosqi +h1cosqt tTM = E0t E0i = 2h2 cosqi h2 cosqt +h1cosqi sinqt may be complex"
+    },
+    {
+      "doc_name": "2_TIR Brewster - Copy.pdf",
+      "page_number": 4,
+      "char_count": 524,
+      "text": "from low index to high index 4 Consider the reflection of an EM wave moving from a low-index (low permittivity) lossless medium to a high-index (high permittivity) lossless medium. x z y ni nt nr n1=1.0 θi θr θt n2=1.33 0 20 40 60 80 0 0.2 0.4 0.6 0.8 1 θi [ degrees ] |Γ| TE TM reflection amplitude 0 20 40 60 80 0 0.2 0.4 0.6 0.8 1 θi [ degrees ] |Γ|2 TE TM reflection power density Observations: - |ΓTE| > |ΓTM| - reflection increases dramatically at grazing incidence - ΓTM = 0 at a specific angle of incidence qi ® 90°"
+    },
+    {
+      "doc_name": "2_TIR Brewster - Copy.pdf",
+      "page_number": 5,
+      "char_count": 312,
+      "text": "Brewster angle 5 Brewster angle = the angle of incidence θi= θB at which the TM reflection coefficient is ΓTM = 0. 0 20 40 60 80 0 0.2 0.4 0.6 0.8 1 θi [ degrees ] |Γ| TE TM reflection amplitude θB tanqB = n2 n1 x z y Ei Hi ni Et Ht nt Er Hr nr n1 θi θr θt n2 TM GTM qi =qB ( ) = 0 The Brewster angle satisfies:"
+    },
+    {
+      "doc_name": "2_TIR Brewster - Copy.pdf",
+      "page_number": 6,
+      "char_count": 494,
+      "text": "Brewster angle derivation 6 Begin with the TM polarization response: Snell’s law of refraction gives: GTM = h2 cosqt -h1cosqi h2 cosqt +h1cosqi = 0 ® h2 cosqt = h1cosqi h2 2 cos2qt = h1 2 cos2qi h2 2 1- sin2qt ( ) = h1 2 1- sin2qi ( ) n1 2 1- sin2qt ( ) = n2 2 1- sin2qi ( ) n1sinqi = n2 sinqt h1 = h0 n1 h2 = h0 n2 n1 2 1- n1 2 n2 2 sin2qi æ è çç ö ø ÷÷ = n2 2 1- sin2qi ( ) 1- n1 2 n2 2 sin2qi = n2 2 n1 2 - n2 2 n1 2 sin2qi sinqi = n2 n1 2 + n2 2 cosqi = n1 n1 2 + n2 2 tanqi = tanqB = n2 n1"
+    },
+    {
+      "doc_name": "2_TIR Brewster - Copy.pdf",
+      "page_number": 7,
+      "char_count": 419,
+      "text": "Brewster angle 7 At the Brewster angle the transmitted wave and reflected wave are orthogonal*: x z y Ei Hi ni Et Ht nt Er Hr nr n1 θi θr θt n2 TM qr +qt = p 2 qi =qB at * prove that this is true Oscillating dipoles in medium 2 cannot generate electric field aligned with the polarization of the reflected wave. z y Ei Hi ni Et Er TM Polarization of the reflected and transmitted waves are orthogonal. ® no reflection"
+    },
+    {
+      "doc_name": "2_TIR Brewster - Copy.pdf",
+      "page_number": 8,
+      "char_count": 498,
+      "text": "0 20 40 60 80 0 0.2 0.4 0.6 0.8 1 0 20 40 60 80 0 0.2 0.4 0.6 0.8 1 from high index to low index 8 Consider the reflection of an EM wave moving from a high-index (high permittivity) lossless medium to a low-index (low permittivity) lossless medium. x z y ni nt nr n1=1.33 θi θr θt n2=1.0 θi [ degrees ] |Γ| TE TM reflection amplitude θi [ degrees ] |Γ|2 TE TM reflection power density Observations: - |ΓTE| > |ΓTM| - ΓTM = 0 at a Brewster angle - total reflection occurs at a critical angle qi =qB"
+    },
+    {
+      "doc_name": "2_TIR Brewster - Copy.pdf",
+      "page_number": 9,
+      "char_count": 428,
+      "text": "0 20 40 60 80 0 0.2 0.4 0.6 0.8 1 total internal reflection 9 total internal reflection = at an interface of increasing index of refraction, reflection is total at angles of incidence greater than a critical angle, θi ≥ θC . θi [ degrees ] |Γ| TE TM reflection amplitude sinqC = n2 n1 The critical angle satisfies: GTM qi ³qC ( ) =1 θB θC Red light reflecting at a water-air interface; the beam is visible because of scattering."
+    },
+    {
+      "doc_name": "2_TIR Brewster - Copy.pdf",
+      "page_number": 10,
+      "char_count": 472,
+      "text": "critical angle derivation 10 Begin with Snell’s law of refraction : n1sinqi = n2 sinqt n1 n2 sinqi = sinqt £1 sinqi £ sinqC = n2 n1 require a real value for θt For angles of incidence beyond the critical angle, θi ≥ θC : sinqt = n1 n2 sinqi >1 cosqt = 1- sin2qt = jX GTM = n1cosqt - n2 cosqi n1cosqt + n2 cosqi = jn1X - n2 cosqi jn1X + n2 cosqi =1 The reflection coefficient magnitudes become: GTE = n1cosqi - n2 cosqt n1cosqi + n2 cosqt = n1cosqi - jn2X n1cosqi + jn2X =1"
+    },
+    {
+      "doc_name": "2_TIR Brewster - Copy.pdf",
+      "page_number": 11,
+      "char_count": 285,
+      "text": "example 1: critical angles of visible light 11 Consider light with a vacuum wavelength of λ0 = 500 nm (green). What is the critical angle for total internal reflection of light escaping into air (approximated as vacuum) from water, n1 = 1.337 ? x z y ni nt nr n1=1.337 θi θr θt n2=1.0"
+    },
+    {
+      "doc_name": "2_TIR Brewster - Copy.pdf",
+      "page_number": 12,
+      "char_count": 241,
+      "text": "θC example 1: critical angles of visible light 12 1) water ( n1 = 1.337 ) and air ( n2 = 1.0 ) n1 n2 sinqC = n2 n1 qC = arcsin 1.0 1.337 æ è ç ö ø ÷ = 48.4° For angles of incidence θi > θC = 48.4°, the water-air interface reflects all light."
+    },
+    {
+      "doc_name": "2_TIR Brewster - Copy.pdf",
+      "page_number": 13,
+      "char_count": 343,
+      "text": "θC example 1: critical angles of visible light 13 1) water ( n1 = 1.337 ) and air ( n2 = 1.0 ) n1 n2 sinqC = n2 n1 qC = arcsin 1.0 1.337 æ è ç ö ø ÷ = 48.4° n1 n2 The light collected from the air side fills an angular cone of half-width θC = 48.4° on the water side. The horizon is angularly compressed. θC Entire sky compressed by refraction."
+    },
+    {
+      "doc_name": "2_TIR Brewster - Copy.pdf",
+      "page_number": 14,
+      "char_count": 311,
+      "text": "/ example 2: critical angle for fiber optics 14 Optical fibers for telecommunications use infrared light with a vacuum wavelength of λ0 = 1550 nm. The refractive index of the glass core and cladding of the fiber are n1 = 1.4728 and n2 = 1.4677. What is the critical angle for total internal reflection? n2 n1 θC"
+    },
+    {
+      "doc_name": "2_TIR Brewster - Copy.pdf",
+      "page_number": 15,
+      "char_count": 387,
+      "text": "/ example 2: critical angle for fiber optics 15 core: n1 = 1.4728 cladding: n2 = 1.4677 n2 n1 θC sinqC = n2 n1 qC = arcsin 1.4677 1.4728 æ è ç ö ø ÷ = 85.23° J. Tyndal (1820-1893) light trapped by water spout in air light trapped by glass fiber core in glass cladding C.K. Kao - 高锟 (1935) Light bounces inside a glass fiber with grazing incidence, contained by total internal reflection."
+    },
+    {
+      "doc_name": "2_TIR Brewster - Copy.pdf",
+      "page_number": 16,
+      "char_count": 386,
+      "text": "summary 16 G = E0r E0i = h2 -h1 h2 +h1 t = E0t E0i = 2h2 h2 +h1 qi =qr g1sinqi = g2 sinqt GTM = E0r E0i = h2 cosqt -h1cosqi h2 cosqt +h1cosqi tTE = E0t E0i = 2h2 cosqi h2 cosqi +h1cosqt GTE = E0r E0i = h2 cosqi -h1cosqt h2 cosqi +h1cosqt tTM = E0t E0i = 2h2 cosqi h2 cosqt +h1cosqi normal incidence: oblique incidence: tanqB = n2 n1 sinqC = n2 n1 Brewster angle: critical angle for TIR:"
+    }
+  ]
+}

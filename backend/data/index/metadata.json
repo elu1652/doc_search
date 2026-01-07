@@ -1,0 +1,999 @@
+{
+  "count": 142,
+  "chunks": [
+    {
+      "doc_name": "2_TIR Brewster - Copy.pdf",
+      "page_number": 2,
+      "chunk_id": "2_TIR Brewster - Copy_p0002_c0000",
+      "word_count": 31,
+      "text": "Lecture Plan Vectors Electrostatics Magnetostatics Time Varying Fields Transmission Lines Plane Waves Reflection and Transmission Reflection at Normal Incidence, Reflection at Oblique Incidence Total Internal Reflection & Brewster Angle Antennas 2"
+    },
+    {
+      "doc_name": "2_TIR Brewster - Copy.pdf",
+      "page_number": 3,
+      "chunk_id": "2_TIR Brewster - Copy_p0003_c0000",
+      "word_count": 115,
+      "text": "Fresnel coefficients 3 There are several important consequences of Fresnel theory, not immediately obvious from the formulae. TM (parallel): TE (normal): x z y Ei Hi ni Et Ht nt Er Hr nr γ1, η1 θi θr θt γ2, η2 x z y Ei Hi ni Et Ht nt Er Hr nr γ1,η1 θi θr θt γ2,η2 qi =qr g1sinqi = g2 sinqt law of reflection: law of refraction: GTM = E0r E0i = h2 cosqt -h1cosqi h2 cosqt +h1cosqi tTE = E0t E0i = 2h2 cosqi h2 cosqi +h1cosqt GTE = E0r E0i = h2 cosqi -h1cosqt h2 cosqi +h1cosqt tTM = E0t E0i = 2h2 cosqi h2 cosqt +h1cosqi sinqt may be complex"
+    },
+    {
+      "doc_name": "2_TIR Brewster - Copy.pdf",
+      "page_number": 4,
+      "chunk_id": "2_TIR Brewster - Copy_p0004_c0000",
+      "word_count": 106,
+      "text": "from low index to high index 4 Consider the reflection of an EM wave moving from a low-index (low permittivity) lossless medium to a high-index (high permittivity) lossless medium. x z y ni nt nr n1=1.0 θi θr θt n2=1.33 0 20 40 60 80 0 0.2 0.4 0.6 0.8 1 θi [ degrees ] |Γ| TE TM reflection amplitude 0 20 40 60 80 0 0.2 0.4 0.6 0.8 1 θi [ degrees ] |Γ|2 TE TM reflection power density Observations: - |ΓTE| > |ΓTM| - reflection increases dramatically at grazing incidence - ΓTM = 0 at a specific angle of incidence qi ® 90°"
+    },
+    {
+      "doc_name": "2_TIR Brewster - Copy.pdf",
+      "page_number": 5,
+      "chunk_id": "2_TIR Brewster - Copy_p0005_c0000",
+      "word_count": 76,
+      "text": "Brewster angle 5 Brewster angle = the angle of incidence θi= θB at which the TM reflection coefficient is ΓTM = 0. 0 20 40 60 80 0 0.2 0.4 0.6 0.8 1 θi [ degrees ] |Γ| TE TM reflection amplitude θB tanqB = n2 n1 x z y Ei Hi ni Et Ht nt Er Hr nr n1 θi θr θt n2 TM GTM qi =qB ( ) = 0 The Brewster angle satisfies:"
+    },
+    {
+      "doc_name": "2_TIR Brewster - Copy.pdf",
+      "page_number": 6,
+      "chunk_id": "2_TIR Brewster - Copy_p0006_c0000",
+      "word_count": 135,
+      "text": "Brewster angle derivation 6 Begin with the TM polarization response: Snell’s law of refraction gives: GTM = h2 cosqt -h1cosqi h2 cosqt +h1cosqi = 0 ® h2 cosqt = h1cosqi h2 2 cos2qt = h1 2 cos2qi h2 2 1- sin2qt ( ) = h1 2 1- sin2qi ( ) n1 2 1- sin2qt ( ) = n2 2 1- sin2qi ( ) n1sinqi = n2 sinqt h1 = h0 n1 h2 = h0 n2 n1 2 1- n1 2 n2 2 sin2qi æ è çç ö ø ÷÷ = n2 2 1- sin2qi ( ) 1- n1 2 n2 2 sin2qi = n2 2 n1 2 - n2 2 n1 2 sin2qi sinqi = n2 n1 2 + n2 2 cosqi = n1 n1 2 + n2 2 tanqi = tanqB = n2 n1"
+    },
+    {
+      "doc_name": "2_TIR Brewster - Copy.pdf",
+      "page_number": 7,
+      "chunk_id": "2_TIR Brewster - Copy_p0007_c0000",
+      "word_count": 84,
+      "text": "Brewster angle 7 At the Brewster angle the transmitted wave and reflected wave are orthogonal*: x z y Ei Hi ni Et Ht nt Er Hr nr n1 θi θr θt n2 TM qr +qt = p 2 qi =qB at * prove that this is true Oscillating dipoles in medium 2 cannot generate electric field aligned with the polarization of the reflected wave. z y Ei Hi ni Et Er TM Polarization of the reflected and transmitted waves are orthogonal. ® no reflection"
+    },
+    {
+      "doc_name": "2_TIR Brewster - Copy.pdf",
+      "page_number": 8,
+      "chunk_id": "2_TIR Brewster - Copy_p0008_c0000",
+      "word_count": 104,
+      "text": "0 20 40 60 80 0 0.2 0.4 0.6 0.8 1 0 20 40 60 80 0 0.2 0.4 0.6 0.8 1 from high index to low index 8 Consider the reflection of an EM wave moving from a high-index (high permittivity) lossless medium to a low-index (low permittivity) lossless medium. x z y ni nt nr n1=1.33 θi θr θt n2=1.0 θi [ degrees ] |Γ| TE TM reflection amplitude θi [ degrees ] |Γ|2 TE TM reflection power density Observations: - |ΓTE| > |ΓTM| - ΓTM = 0 at a Brewster angle - total reflection occurs at a critical angle qi =qB"
+    },
+    {
+      "doc_name": "2_TIR Brewster - Copy.pdf",
+      "page_number": 9,
+      "chunk_id": "2_TIR Brewster - Copy_p0009_c0000",
+      "word_count": 82,
+      "text": "0 20 40 60 80 0 0.2 0.4 0.6 0.8 1 total internal reflection 9 total internal reflection = at an interface of increasing index of refraction, reflection is total at angles of incidence greater than a critical angle, θi ≥ θC . θi [ degrees ] |Γ| TE TM reflection amplitude sinqC = n2 n1 The critical angle satisfies: GTM qi ³qC ( ) =1 θB θC Red light reflecting at a water-air interface; the beam is visible because of scattering."
+    },
+    {
+      "doc_name": "2_TIR Brewster - Copy.pdf",
+      "page_number": 10,
+      "chunk_id": "2_TIR Brewster - Copy_p0010_c0000",
+      "word_count": 100,
+      "text": "critical angle derivation 10 Begin with Snell’s law of refraction : n1sinqi = n2 sinqt n1 n2 sinqi = sinqt £1 sinqi £ sinqC = n2 n1 require a real value for θt For angles of incidence beyond the critical angle, θi ≥ θC : sinqt = n1 n2 sinqi >1 cosqt = 1- sin2qt = jX GTM = n1cosqt - n2 cosqi n1cosqt + n2 cosqi = jn1X - n2 cosqi jn1X + n2 cosqi =1 The reflection coefficient magnitudes become: GTE = n1cosqi - n2 cosqt n1cosqi + n2 cosqt = n1cosqi - jn2X n1cosqi + jn2X =1"
+    },
+    {
+      "doc_name": "2_TIR Brewster - Copy.pdf",
+      "page_number": 11,
+      "chunk_id": "2_TIR Brewster - Copy_p0011_c0000",
+      "word_count": 54,
+      "text": "example 1: critical angles of visible light 11 Consider light with a vacuum wavelength of λ0 = 500 nm (green). What is the critical angle for total internal reflection of light escaping into air (approximated as vacuum) from water, n1 = 1.337 ? x z y ni nt nr n1=1.337 θi θr θt n2=1.0"
+    },
+    {
+      "doc_name": "2_TIR Brewster - Copy.pdf",
+      "page_number": 12,
+      "chunk_id": "2_TIR Brewster - Copy_p0012_c0000",
+      "word_count": 57,
+      "text": "θC example 1: critical angles of visible light 12 1) water ( n1 = 1.337 ) and air ( n2 = 1.0 ) n1 n2 sinqC = n2 n1 qC = arcsin 1.0 1.337 æ è ç ö ø ÷ = 48.4° For angles of incidence θi > θC = 48.4°, the water-air interface reflects all light."
+    },
+    {
+      "doc_name": "2_TIR Brewster - Copy.pdf",
+      "page_number": 13,
+      "chunk_id": "2_TIR Brewster - Copy_p0013_c0000",
+      "word_count": 75,
+      "text": "θC example 1: critical angles of visible light 13 1) water ( n1 = 1.337 ) and air ( n2 = 1.0 ) n1 n2 sinqC = n2 n1 qC = arcsin 1.0 1.337 æ è ç ö ø ÷ = 48.4° n1 n2 The light collected from the air side fills an angular cone of half-width θC = 48.4° on the water side. The horizon is angularly compressed. θC Entire sky compressed by refraction."
+    },
+    {
+      "doc_name": "2_TIR Brewster - Copy.pdf",
+      "page_number": 14,
+      "chunk_id": "2_TIR Brewster - Copy_p0014_c0000",
+      "word_count": 57,
+      "text": "/ example 2: critical angle for fiber optics 14 Optical fibers for telecommunications use infrared light with a vacuum wavelength of λ0 = 1550 nm. The refractive index of the glass core and cladding of the fiber are n1 = 1.4728 and n2 = 1.4677. What is the critical angle for total internal reflection? n2 n1 θC"
+    },
+    {
+      "doc_name": "2_TIR Brewster - Copy.pdf",
+      "page_number": 15,
+      "chunk_id": "2_TIR Brewster - Copy_p0015_c0000",
+      "word_count": 75,
+      "text": "/ example 2: critical angle for fiber optics 15 core: n1 = 1.4728 cladding: n2 = 1.4677 n2 n1 θC sinqC = n2 n1 qC = arcsin 1.4677 1.4728 æ è ç ö ø ÷ = 85.23° J. Tyndal (1820-1893) light trapped by water spout in air light trapped by glass fiber core in glass cladding C.K. Kao - 高锟 (1935) Light bounces inside a glass fiber with grazing incidence, contained by total internal reflection."
+    },
+    {
+      "doc_name": "2_TIR Brewster - Copy.pdf",
+      "page_number": 16,
+      "chunk_id": "2_TIR Brewster - Copy_p0016_c0000",
+      "word_count": 85,
+      "text": "summary 16 G = E0r E0i = h2 -h1 h2 +h1 t = E0t E0i = 2h2 h2 +h1 qi =qr g1sinqi = g2 sinqt GTM = E0r E0i = h2 cosqt -h1cosqi h2 cosqt +h1cosqi tTE = E0t E0i = 2h2 cosqi h2 cosqi +h1cosqt GTE = E0r E0i = h2 cosqi -h1cosqt h2 cosqi +h1cosqt tTM = E0t E0i = 2h2 cosqi h2 cosqt +h1cosqi normal incidence: oblique incidence: tanqB = n2 n1 sinqC = n2 n1 Brewster angle: critical angle for TIR:"
+    },
+    {
+      "doc_name": "moore.pdf",
+      "page_number": 1,
+      "chunk_id": "moore_p0001_c0000",
+      "word_count": 285,
+      "text": "May/June 2016 Copublished by the IEEE CS and the AIP 1521-9615/16/$33.00 © 2016 IEEE Computing in Science & Engineering 41 The End of Moore’s Law: A New Beginning for Information Technology Thomas N. Theis | Columbia University H.-S. Philip Wong | Stanford University Far from signaling an end to progress, the gradual end of Moore’s law will open a new era in information technology as the focus of research and development shifts from miniaturization of long-established technologies to the coordinated introduction of new devices, new integration technologies, and new architectures for computing. “From the end spring new beginnings.”—Pliny the Elder G ordon Moore’s 1965 and 1975 papers1,2 still shine brilliantly. While the value of continued minia- turization of electronic components was already well understood in the 1950s,3 Moore’s 1965 paper championed the importance of integrated circuits at a time when many still felt that the job of semiconductor manufacturers was to deliver discrete diodes and transistors so that designers could build their own circuits.4 The 1965 paper also described how integration complexity can be traded for manu- facturing yield to minimize cost per component, and on that basis, predicted continued exponential improve- ments in cost and complexity with foreseeable improvements in manufacturing processes. Moore’s 1975 paper presented another important insight: advances in integration complexity come from three distinct factors— increase in silicon die size, reduction in feature size, and “device and circuit cleverness.” These insights from 1965 and 1975 have broadly guided investment in semiconductor technology development ever since. On top of that, Moore’s famous 1975 prediction that circuit complexity would double every two years2 proved remarkably prescient and astonishingly durable. But all exponential trends must come to an end. The End of Moore’s Law"
+    },
+    {
+      "doc_name": "moore.pdf",
+      "page_number": 2,
+      "chunk_id": "moore_p0002_c0000",
+      "word_count": 350,
+      "text": "42 March/April 2017 The End of Moore’s Law Figure 1 shows a very important exponential trend in information technology that already shows a sharp slowing of progress. In 1988, Rolf Landauer5 published some remarkable data on energy dissipation in computing that had been collected over many years by his IBM colleague Robert Keyes. From the 1940s through the 1980s, a span that includes the replace- ment of vacuum tubes by bipolar transistors, the in- vention of the integrated circuit, and the early stages of the replacement of bipolar transistors by field-effect transistors (FETs), the typical energy dissipated in a digital switching event dropped exponentially by over 10 orders of magnitude. We replotted that data in Figure 1 along with Landauer’s extrapolation of the trend toward switching energies on the order of the thermal fluctuation energy, kT, evaluated at T = 300 K. Landauer was well aware that the switching energy would not approach kT around 2015, not with the es- tablished complementary metal-oxide-semiconductor (CMOS) device and circuit technology. His extrapo- lation was a way of highlighting the possibility of, and perhaps the need for, a new way of computing. Some have mistaken the kT per switching event as a fundamental lower bound on the energy con- sumption of digital computation. Landauer knew that it isn’t. His 1988 publication reviewed funda- mental research demonstrating the possibility of an energy-conserving form of computation. As in today’s circuits, the devices in energy-conserving circuits would store enough energy—many times kT—to reliably distinguish the digital state from the inevi- table thermal noise. For good engineering reasons, today’s circuits dissipate that stored energy every time a device is switched. In contrast, energy- conserving circuits would dissipate only a small frac- tion of the stored energy in each switching event. In such circuits, there’s no fundamental lower bound on the energy efficiency of digital computation. Although no commercially viable energy- conserving computing systems emerged in the 1990s or later, digital quantum computing, still in its infancy, exemplifies the energy-conserving approach. To show what did happen in the commercial sector af- ter 1988, we added data to Figure"
+    },
+    {
+      "doc_name": "moore.pdf",
+      "page_number": 2,
+      "chunk_id": "moore_p0002_c0001",
+      "word_count": 350,
+      "text": "bound on the energy efficiency of digital computation. Although no commercially viable energy- conserving computing systems emerged in the 1990s or later, digital quantum computing, still in its infancy, exemplifies the energy-conserving approach. To show what did happen in the commercial sector af- ter 1988, we added data to Figure 1 showing switch- ing energies for minimum channel width CMOS FET technologies based on technical publications from IBM and Intel. For a while, switching energy continued to drop rapidly, as IBM led the industry in rapidly reducing operating voltage. Roughly fol- lowing the elegant scaling rules laid out by Robert Dennard and colleagues,6 each successive genera- tion of smaller, lower voltage, lower power devices was also faster. Increasingly potent CMOS technol- ogy extended the long run of exponential increases in microprocessor clock frequency7—a key mea- sure of computing performance—that had begun with the Intel 4004 in 1972. And the ever smaller, ever cheaper transistors enabled rapid elaboration of computer architecture. For example, the intro- duction in the 1990s of sophisticated approaches to instruction-level parallelism (superscalar architectures) further multiplied the system-level performance gains from increasing clock speed. By the late 1990s, CMOS had displaced the more power-hungry bi- polar transistor from its last remaining applications in high-performance computing. Despite these tri- umphs, the historic rate of reduction in switching energy couldn’t be maintained through the 1990s as the FET approached some fundamental constraints to its further development. Physical Constraints on Continued Miniaturization Note that this slowing of a highly desirable ex- ponential trend in information technology—the break in slope so evident in Figure 1—has noth- ing to do with the approach of switching energy toward the thermal fluctuation energy. Even in Figure 1. Minimum switching energy dissipation in logic devices used in computing systems as a function of time. Black diamonds replicate data from Rolf Landauer,5 and the dashed line is Landauer’s 1988 extrapolation of the historic trend toward kT (evaluated at T = 300 K), indicated by the dotted line. Triangles and Xs are published values from IBM and Intel, respectively, compiled by Chi-Shuen Lee and Jieying Luo at Stanford"
+    },
+    {
+      "doc_name": "moore.pdf",
+      "page_number": 2,
+      "chunk_id": "moore_p0002_c0002",
+      "word_count": 127,
+      "text": "replicate data from Rolf Landauer,5 and the dashed line is Landauer’s 1988 extrapolation of the historic trend toward kT (evaluated at T = 300 K), indicated by the dotted line. Triangles and Xs are published values from IBM and Intel, respectively, compiled by Chi-Shuen Lee and Jieying Luo at Stanford University during their PhD thesis research with one of the authors (Wong). Open squares are values from the 2013 International Technology Roadmap for Semiconductors (ITRS). The data is available at https://purl.stanford.edu/gc095kp2609. Current, up-to-date data can be accessed at https:// nano.stanford.edu/cmos-technology-scaling-trend. 1E-21 1E-19 1E-17 1E-15 1E-13 1E-11 1E-09 1E-07 1E-05 1E-03 1940 1960 1980 2000 2020 2040 Switching energy (J) Year 1988 extrapolation Landauer 1988 kT(300) IBM Intel ITRS Rapid V reduction Slower V reduction Clock freq. plateaus"
+    },
+    {
+      "doc_name": "moore.pdf",
+      "page_number": 3,
+      "chunk_id": "moore_p0003_c0000",
+      "word_count": 350,
+      "text": "www.computer.org/cise 43 these minimum channel width devices from IBM and Intel, the stored energy that distinguishes digi- tal state is orders of magnitude greater than kT. In practical logic circuits, with wider channel devices and associated wiring, the stored energy is roughly 100 times greater than the minimum switching en- ergies shown in Figure 1. Thus, in today’s smallest commercial devices, thermal upsets of digital state are extremely unlikely and therefore irrelevant to device and circuit design. So what did change in the 1990s? Miniaturiza- tion of devices continued at pace but along lines that increasingly deviated from Dennard’s scaling rules. In particular, the gate insulator thickness and the operating voltage could no longer be simply re- duced along with other device dimensions. Further reduction in insulator thickness would have resulted in unacceptable (and exponential) increases in gate leakage current through direct quantum tunneling. Further reduction in operating voltage swing would have resulted in either unacceptably low channel current in the “on” state (unacceptable decreases in switching speed) or increased leakage current in the “off” state (unacceptable increases in passive power). The physics that limits further voltage reduction is well known and relatively straightforward.8 Suffice it to say that with operating voltages now on the order of 1 V, the FET is close to its voltage scaling limit for operation at room temperature and above. Future voltage reductions will be limited. Detailed and extensive analyses of these and other scaling issues can be found in the litera- ture,9–11 but a simple scaling model provides insight regarding their impact on the industry.8 The model assumes that continued rapid innovation in materi- als and device structures12,13 will sustain the Moore’s law trends in integration density and device switch- ing speed. It further assumes that operating voltage is fixed from technology generation to technology generation. Under these simplifying assumptions, the areal power density grows exponentially from generation to generation unless clock frequency is fixed and processor cores are brought onto the die at a rate significantly less than what would be possible based on lithographic ground rules.8 This simple model thus gives a"
+    },
+    {
+      "doc_name": "moore.pdf",
+      "page_number": 3,
+      "chunk_id": "moore_p0003_c0001",
+      "word_count": 350,
+      "text": "technology generation. Under these simplifying assumptions, the areal power density grows exponentially from generation to generation unless clock frequency is fixed and processor cores are brought onto the die at a rate significantly less than what would be possible based on lithographic ground rules.8 This simple model thus gives a surprisingly good account of some broad developments in mi- croelectronics in the past decade. Clock frequen- cies plateaued between 2003 and 2005 and have been stagnant ever since. The performance of to- day’s systems is increasingly power constrained. The devices and circuits could be clocked at higher frequencies but only at unacceptable levels of pow- er and heat generation that would compromise critical attributes such as battery life in consumer products and the cost of cooling and powering servers in large datacenters. And the introduction of multiple cores has been slower than the rate that could be supported by advances in lithography and integration density. Perhaps this reflects the failure of software developers to find ways to fully exploit core-level parallelism for many important applica- tions of computing, but the model suggests that the physics of CMOS transistor switching and the resulting heat generation has been an additional, if not dominant, limiting factor. The outlook for the future is more of the same, as suggested by the forward-looking data in Figure 1 from the 2013 In- ternational Technology Roadmap for Semiconduc- tors. The modest reductions in switching energy are the projected result of continued aggressive re- duction of device size and very modest reductions in operating voltage. These advances would sup- port a glacially slow 4 percent compounded annual growth in clock frequency through 2028. The break in slope in Figure 1 thus marks the beginning of a still-ongoing transition to an era of constant voltage transistor scaling. This transition is having a big effect on the microelectronics industry, as fewer and fewer manufacturers strive to maintain the Moore’s law development cadence. Many observ- ers, including Gordon Moore himself,4 have pointed to capital costs associated with manufacturing, which are rising much faster than industry revenue, as the eventual limiting factor."
+    },
+    {
+      "doc_name": "moore.pdf",
+      "page_number": 3,
+      "chunk_id": "moore_p0003_c0002",
+      "word_count": 169,
+      "text": "is having a big effect on the microelectronics industry, as fewer and fewer manufacturers strive to maintain the Moore’s law development cadence. Many observ- ers, including Gordon Moore himself,4 have pointed to capital costs associated with manufacturing, which are rising much faster than industry revenue, as the eventual limiting factor. To this factor, we must add the impact of a declining return on invest- ment for developing each new generation of smaller devices and denser circuits. For the three decades prior to 2005, clock frequency, integration density, and cost per device all improved exponentially with each technology generation, while active and pas- sive power were contained within economically acceptable bounds. Since 2005, integration den- sity and cost per device have continued to improve, and manufacturers have emphasized the increas- ing number of processors (cores) and the amount of memory they can place on a single die. How- ever, with clock frequencies stagnant, the resulting It’s no surprise that the replacement cycle for computing equipment of all sorts has lengthened."
+    },
+    {
+      "doc_name": "moore.pdf",
+      "page_number": 4,
+      "chunk_id": "moore_p0004_c0000",
+      "word_count": 350,
+      "text": "The End of Moore’s Law 44 March/April 2017 performance gains have been muted. Furthermore, the more straightforward elaborations of the stan- dard von Neumann computer architecture have already been implemented,7 and prospects for sig- nificant performance gains from further increases in parallelism appear limited even at the multicore level.14,15 It’s no surprise then that the replacement cycle for computing equipment of all sorts has lengthened. An increasing number of semiconductor manufacturers are finding profits by investing in de- velopment of product attributes, such as architectures for improved memory access, that have little to do with smaller feature size. Figure 2 shows progress in three key indicators of the achievable integration density for complex digital logic circuits since 1994. Progress is still rapid, but taken together, these indicators show a significant slowing in the last decade. The Moore’s law development cadence—the regular doubling of integration density—appears to be slowing. While end users still see improvements in per- formance and energy efficiency as greater numbers of memory devices are brought closer to processor cores, these gains cannot be long sustained with current memory devices and architectures. Static random access memory (SRAM), the fast memory that now occupies over half the surface area of a microprocessor chip, uses six FETs to store a bit of information. Dynamic random access memory (DRAM), the slower but denser and therefore less expensive memory that usually resides on memory chips peripheral to the processor, uses one FET and one capacitor to store a bit. Flash memory, the very dense but rather slow memory that stores data when the power is off, uses one FET with a specially designed gate structure to store one bit (or more re- cently, several bits). Thus each of these dominant devices in today’s memory hierarchy is subject to scaling constraints similar to those for the FETs used in logic, plus additional constraints unique to each device. Despite these daunting problems, we’re very optimistic about the prospects for further dramatic advances in computing technology. After decades of progress centered on miniaturization of the CMOS transistor, we see a growing potential for advances based"
+    },
+    {
+      "doc_name": "moore.pdf",
+      "page_number": 4,
+      "chunk_id": "moore_p0004_c0001",
+      "word_count": 350,
+      "text": "those for the FETs used in logic, plus additional constraints unique to each device. Despite these daunting problems, we’re very optimistic about the prospects for further dramatic advances in computing technology. After decades of progress centered on miniaturization of the CMOS transistor, we see a growing potential for advances based on the discovery and implemen- tation of truly new devices, integration processes, and architectures for computing. By truly new devices, we mean devices that operate by physical principles that are fundamentally different from the operating principle of the FET and are there- fore not subject to its fundamental limits, particu- larly the voltage scaling limit. By truly new integra- tion technologies, we mean monolithic integration in three dimensions in a fine-grained manner that immerses memory within computational units. And by truly new architectures, we mean circuit- and higher-level architectures that are much more energy efficient than the von Neumann architec- ture, particularly for the important algorithms and applications of the coming decades. We now touch briefly on some of the emerging research concepts that fuel our optimism. New Devices for Logic As we write, several distinct physical principles are known by which a voltage-gated switch (that is, a transistor-like device) might avoid the voltage scaling limit of the conventional FET.8,16 For example, some of these operating principles invoke a physical mechanism that breaks the direct link between externally applied operating voltage and the internal potential that gates the flow of current. Of course, just changing the device physics to embody one of these operating principles doesn’t guarantee a more energy-efficient low-voltage digital switch. For each proposed device concept, the switching characteristics and other important device attributes will depend critically on the achievable properties of materials and the details of the device structure. Figure 2. Three key measures of integration density as a function of time. Blue dots show static random access memory (SRAM) density. Green triangles show M1 pitch, the minimum wire-to-wire spacing in the first wiring layer. Red squares show CGP or contacted gate pitch, the minimum spacing between transistors. Progress is still rapid, but there’s evidence of slowing"
+    },
+    {
+      "doc_name": "moore.pdf",
+      "page_number": 4,
+      "chunk_id": "moore_p0004_c0002",
+      "word_count": 117,
+      "text": "as a function of time. Blue dots show static random access memory (SRAM) density. Green triangles show M1 pitch, the minimum wire-to-wire spacing in the first wiring layer. Red squares show CGP or contacted gate pitch, the minimum spacing between transistors. Progress is still rapid, but there’s evidence of slowing in recent years. Data compiled from published literature by Chi- Shuen Lee at Stanford University during his PhD thesis research with one of the authors (Wong). The data is available at https://purl.stanford.edu/gc095kp2609. Current, up-to-date data can be accessed at https:// nano.stanford.edu/cmos-technology-scaling-trend. 0.01 0.1 1 0.01 0.10 1.00 10.00 100.00 1990 1995 2000 2005 2010 2015 2020 CGP/M1 pitch (µm) SRAM area (µm2) Year SRAM CGP M1 pitch"
+    },
+    {
+      "doc_name": "moore.pdf",
+      "page_number": 5,
+      "chunk_id": "moore_p0005_c0000",
+      "word_count": 350,
+      "text": "www.computer.org/cise 45 All currently proposed low-voltage device concepts are still in the early research stage. Laboratory proto- types do not yet exhibit characteristics that would jus- tify focused commercial product development. How- ever, many of these device concepts are evolving rapidly as researchers discover and understand the problems and invent solutions. It therefore seems likely that ad- ditional low-voltage devices will be invented. If a high- performance low-voltage device does emerge in coming years, it could greatly loosen the power and heat gen- eration constraints that currently limit computing. New Devices for Memory Several forces drive the exploration of new devices for memory. We already mentioned the increasing difficulty in further miniaturization of the estab- lished memory devices—namely, SRAM, DRAM, and flash. New memory devices might be more eas- ily scaled to smaller sizes. A second driving force is the changing computing workload. The memory hi- erarchy employed today has been optimized for ap- plications with data locality, yet a growing fraction of common workloads involve loosely structured data and require frequent memory access across a large address space. Such data movement is expen- sive in latency as well as energy consumption, espe- cially when data need to come from off-chip memory through a data bus with limited bandwidth.17 Off- chip memory access can account for as much as 90 percent of energy and commensurate execution time in today’s computing systems running data-intensive algorithms.17 Finally, and perhaps most importantly, some emerging memory devices may allow more cost-effective integration of large amounts of mem- ory with logic. Of today’s dominant memory tech- nologies, only SRAM can be readily integrated with high-performance CMOS logic. Integrating DRAM and flash on the same chip with processor cores is difficult and often not cost-effective. Thus, many new memory device options are being explored,18,19 including spin transfer torque magnetic RAM (STT-MRAM), ferroelectric RAM (FERAM), conductive bridge RAM (CBRAM), re- sistive RAM (RRAM), and phase change memory (PCM). All of these memories share some highly desirable attributes: they’re nonvolatile, each cell of the memory array can be randomly read without destroying the information stored and written with-"
+    },
+    {
+      "doc_name": "moore.pdf",
+      "page_number": 5,
+      "chunk_id": "moore_p0005_c0001",
+      "word_count": 350,
+      "text": "transfer torque magnetic RAM (STT-MRAM), ferroelectric RAM (FERAM), conductive bridge RAM (CBRAM), re- sistive RAM (RRAM), and phase change memory (PCM). All of these memories share some highly desirable attributes: they’re nonvolatile, each cell of the memory array can be randomly read without destroying the information stored and written with- out first erasing the stored bit, they cover a broad range of read/write characteristics that span the en- tire memory hierarchy, and they’re fabricated using temperatures below those used for fabricating the interconnections (the wires connecting transistors). The first three attributes open vast opportunities for rethinking the design of the memory hierarchy to optimize energy dissipation and performance for various application workloads. The last attribute en- ables incorporation of memory devices above blocks of CMOS logic and thus allows seamless, fine- grained integration of memory and logic. While sharing desirable common attributes, each of these emerging technologies differs from and com- plements the others on the basis of key attributes: read/ write speed, read/write power and energy consump- tion, retention and endurance properties, and device density (area of the memory cell). For example, Fig- ure 3 shows published data20 for write energy plotted against memory cell area. The tradeoffs vary greatly among the various types of memory. The physics of magnetic switching makes STT-MRAM singularly fast and thus well suited to be placed close to proces- sor cores. However, one of its present limitations is the high write energy and resulting energy consumption. The write energy for STT-MRAM (and also for PCM) is proportional to the memory cell area because a Figure 3. Programming energy versus memory cell area from published data for leading emerging nonvolatile memory technologies: spin transfer torque magnetic random access memory (STT-MRAM), phase change memory (PCM), conductive bridge random access memory (CBRAM), and resistive random access memory (RRAM). Both STT-MRAM and PCM require a critical current density to switch the memory state, thus the programming energy is proportional (purple and green dashed lines) to the memory cell area. Conduction in CBRAM and RRAM is filamentary, therefore the programming energy is independent of the memory cell area."
+    },
+    {
+      "doc_name": "moore.pdf",
+      "page_number": 5,
+      "chunk_id": "moore_p0005_c0002",
+      "word_count": 97,
+      "text": "memory (RRAM). Both STT-MRAM and PCM require a critical current density to switch the memory state, thus the programming energy is proportional (purple and green dashed lines) to the memory cell area. Conduction in CBRAM and RRAM is filamentary, therefore the programming energy is independent of the memory cell area. Data from https:// nano.stanford.edu/stanford-memory-trends. 10–5 10–6 10–7 10–8 10–9 10–10 10–11 10–12 10–13 10–14 10–15 10–1 100 101 102 103 104 105 106 107 Cell area (nm2) Write energy (J) 0 1 4 11 Equivalent contact diameter (nm) 36 113 357 1,128 3,568 RRAM CBRAM PCM STT-MRAM"
+    },
+    {
+      "doc_name": "moore.pdf",
+      "page_number": 6,
+      "chunk_id": "moore_p0006_c0000",
+      "word_count": 350,
+      "text": "The End of Moore’s Law 46 March/April 2017 certain current density is required to switch cell resis- tance. In contrast, RRAM and CBRAM write energy shows no dependency on the memory cell area because of the filamentary nature and very small cross-sectional area of the conduction path. Continued miniaturiza- tion should reduce the energy consumption of STT- MRAM and PCM to acceptable levels. Continued advances in materials and device physics could further reduce the energy consumption of these memories. New Devices Combining the Functions of Memory and Logic Magnetism has long been the basis for informa- tion storage devices such as the hard-disk drive and STT-MRAM. As a magnet is made smaller, less energy is required to switch its polarization. Fur- thermore, physicists and materials scientists have in recent years discovered new, energy-efficient switching mechanisms. Researchers are therefore beginning to explore and exploit the new physics of nanomagnetism in devices for digital logic. Early device concepts for magnetic logic suffered from the drawback that there was no simple and direct way for the magnetic state of one device to switch the magnetic state of another device. (A circuit designer would point out that the devices don’t concatenate.) Thus All-Spin Logic, a nanomagnetic device and circuit family that solves this problem,21 generated significant interest when it was proposed. Another exciting research direction is voltage-controlled magnetism.22 Compared to a current-controlled switching mechanism such as that employed in STT- MRAM, voltage-switched magnetic devices should be faster and more energy efficient. Much of the interest in nanomagnetic logic lies in the promise of combining the functions of logic and memory in a single device. Such devices could eliminate the need to save the state of a computa- tion to memory before the power is turned off. This capability would be of immediate value in power- starved systems dependent on intermittent power sources, and in the longer term, it could profoundly change computer architecture. New Integration Processes The realization of monolithically integrated multi- layer logic and memory would be a revolution, and that revolution could already be brewing. Multi- layered flash memory with 48 layers"
+    },
+    {
+      "doc_name": "moore.pdf",
+      "page_number": 6,
+      "chunk_id": "moore_p0006_c0001",
+      "word_count": 350,
+      "text": "power- starved systems dependent on intermittent power sources, and in the longer term, it could profoundly change computer architecture. New Integration Processes The realization of monolithically integrated multi- layer logic and memory would be a revolution, and that revolution could already be brewing. Multi- layered flash memory with 48 layers is already in production and represents one of the earliest device technologies to truly embrace monolithic 3D inte- gration as a route for technology advancement. The mixing of logic and memory in monolithic 3D stacks is much easier if the high temperatures often required for synthesis of successive layers of electronic materials can be avoided in the low-temperature device integration process. In addition, device lay- ers should be very thin so that the holes for electri- cal connections between layers can have a low aspect ratio. Thus, it’s desirable to synthesize high-quality material for a device layer at high temperature, thin the layer, and subsequently transfer it to the stack. For silicon, this layer transfer concept has a long his- tory23,24 with a proven track record as a manufactur- ing process.25 Emerging electronic materials such as carbon nanotubes26 and 2D atomic crystals27 are promising as future FET channel materials be- cause their natural crystal structures are atomically thin due to the special bonding configuration of the constituent atoms, and their carrier transport isn’t affected by the imperfections of the surfaces. These materials, which are synthesized and then transferred to a target substrate for 3D integration, are making rapid progress toward meeting future performance targets. Many of the new memories described above already use low-temperature deposited materials and are therefore commensurate with monolithic 3D integration technologies. While each additional layer incurs some yield loss, a conventional 2D chip with an equivalent area would incur similar yield loss without the benefit of much shorter 3D interconnec- tions and without the ability to optimize fabrication processes for each device layer. Thus, not too many years from now, a com- puting system could have register files and SRAM as fast first-level cache. Second-level cache could utilize high-endurance, fast-access STT-MRAM or a variant. Slower, nonvolatile,"
+    },
+    {
+      "doc_name": "moore.pdf",
+      "page_number": 6,
+      "chunk_id": "moore_p0006_c0002",
+      "word_count": 123,
+      "text": "much shorter 3D interconnec- tions and without the ability to optimize fabrication processes for each device layer. Thus, not too many years from now, a com- puting system could have register files and SRAM as fast first-level cache. Second-level cache could utilize high-endurance, fast-access STT-MRAM or a variant. Slower, nonvolatile, very high-density memory further out in the memory hierarchy might utilize PCM, RRAM, or CBRAM, monolithically integrated with the processor cores. RRAM and CBRAM have already demonstrated the ability to read/write at about 1 V at 10 ns speed, with more than a billion endurance cycles and good energy efficiency. Much of the interest in nanomagnetic logic lies in the promise of combining the functions of logic and memory in a single device."
+    },
+    {
+      "doc_name": "moore.pdf",
+      "page_number": 7,
+      "chunk_id": "moore_p0007_c0000",
+      "word_count": 350,
+      "text": "www.computer.org/cise 47 Device architectures have already been demon- strated for a 3D RRAM that uses a cost-effective approach that doesn’t require a lithography step for every additional layer. With a future pattern feature size of 5 nm half-pitch and 128 layers of 3D struc- ture, 64 Tbits of relatively fast nonvolatile memory could reside on a single microprocessor chip. New Architectures for Computing Today’s standard “von Neumann” computer archi- tecture was originally developed to allow a simple sequential programming model. (Language, and therefore conscious logical thought, is inherently linear and sequential. Humans aren’t good at multi- tasking.) Focusing on the instruction set as an ab- straction independent of the hardware has allowed hardware and software designers to work indepen- dently, promoted backward compatibility of code, and delivered many other benefits. However, these benefits came at a cost in computational efficiency. This is evident from the one- to three-orders-of- magnitude improvements in computational perfor- mance and energy efficiency that are routinely obtained on specific algorithms implemented on application- specific integrated circuits (ASICs), digital signal pro- cessors, and field-programmable gate arrays (FPGAs). At a fundamental level, this is because the asso- ciated design and programming models for ASICs and FPGAs result in better mapping of the opera- tions of algorithms to a set of physical resources used to perform those operations. A typical smartphone now contains a dozen or more specialized circuits or “accelerators” to relieve the central processing units of repetitive time- and energy-consuming tasks such as video processing. Designers of larger systems such as data servers are also incorporating such specialized “accelerators.” The broad adop- tion of GPUs and their generalization as general- purpose GPUs (GPGPUs) has also pointed to the merits of tailoring the computing architecture for specific applications, algorithms, and dataflow. In increasingly power-constrained systems, this is a good use of the ever cheaper transistors delivered by the Moore’s law development paradigm. We can easily envision future energy-efficient systems consisting of a great many accelerators executing specific operations or algorithms, their interactions orchestrated to perform larger tasks, and turned on and off as needed. System architecture could be"
+    },
+    {
+      "doc_name": "moore.pdf",
+      "page_number": 7,
+      "chunk_id": "moore_p0007_c0001",
+      "word_count": 350,
+      "text": "good use of the ever cheaper transistors delivered by the Moore’s law development paradigm. We can easily envision future energy-efficient systems consisting of a great many accelerators executing specific operations or algorithms, their interactions orchestrated to perform larger tasks, and turned on and off as needed. System architecture could be moving in this direction, but there’s risk of complicating and encumbering the programming model. Perhaps more important, the number of different useful algorithms is large, and there seems to be little commonality of optimum hardware resources even among algorithms seen from a software perspective as closely related.28 Because transistors will never be completely free (a daring prediction!), system architects must strive to identify the most important and broadly applicable operations and algorithms for acceleration. One area ripe for innovation is the architecture of memory access. Computing workloads are chang- ing. Although single-thread performance is still im- portant, many applications are increasingly memory bound. The memory hierarchy has been optimized for applications with data locality, yet many of today’s applications involve large, loosely structured datasets, requiring frequent memory access across a large ad- dress space. The data movement increases latency as well as energy consumption, particularly when data must be brought to the processor through a bus with limited bandwidth.17 Integrating ever larger amounts of memory on chip with the processor cores will there- fore continue to be a priority, and progress is likely to be sustained and accelerated by the emergence of memory devices such as STT-MRAM, PCM, and RRAM. At the cost of some increase in architectural complexity, concepts such as logic in memory (mov- ing some computation to the cache) and memory in logic (moving some cache inside the CPU) further reduce latency and energy dissipation by reducing data movement. In the literature for many years, these concepts are now the focus of serious development efforts. Progress will be sustained and accelerated by the development of device technologies that enable monolithic integration of multiple layers of logic and memory connected by nanometer-scale, ultra-dense interlayer connections, or even putting logic and memory on the same layer.17,18 These developments in"
+    },
+    {
+      "doc_name": "moore.pdf",
+      "page_number": 7,
+      "chunk_id": "moore_p0007_c0002",
+      "word_count": 99,
+      "text": "are now the focus of serious development efforts. Progress will be sustained and accelerated by the development of device technologies that enable monolithic integration of multiple layers of logic and memory connected by nanometer-scale, ultra-dense interlayer connections, or even putting logic and memory on the same layer.17,18 These developments in memory access can be seen as relatively straightforward elaborations of the conventional von Neumann architecture. The recent We can easily envision future energy-efficient systems consisting of a great many accelerators executing specific operations or algorithms, their interactions orchestrated to perform larger tasks, and turned on and off as needed."
+    },
+    {
+      "doc_name": "moore.pdf",
+      "page_number": 8,
+      "chunk_id": "moore_p0008_c0000",
+      "word_count": 350,
+      "text": "The End of Moore’s Law 48 March/April 2017 emergence of deep learning algorithms29 for impor- tant commercial applications could herald more radi- cal changes in computer architecture. A type of neural network algorithm, inspired by ideas about the archi- tecture and function of the brain, deep learning al- gorithms have, in recent years, surpassed the perfor- mance of all other known algorithms for image clas- sification, speech recognition, and other important pattern recognition tasks.29 However, training these algorithms on conventional computers is energy- and time-intensive. Researchers are therefore exploring the potential of GPGPUs and FPGAs to accelerate these tasks and improve energy efficiency.30 The commercial success of deep learning algorithms is also motivating the broader explora- tion of neuromorphic or other biologically- inspired architectures for computing. To improve perfor- mance and energy efficiency, some research groups are designing and testing dedicated hardware to realize various neural network models. IBM’s True- North chip31 illustrates some of the design tradeoffs. TrueNorth uses digital CMOS technology to imple- ment a particular model known as a spiking neural network. The choice of a fully digital implementation gives the designers considerable freedom to balance the goals of improved performance and energy effi- ciency against the need for programmability in con- figuring the hardware for variants of the ever evolving algorithms. However, much of the circuit area in the resulting chip is dedicated to the SRAM memory, which stores synaptic weights (the strength of the connections between computational nodes), and much of the power goes to accessing this memory. In general, the number of synaptic weights that typically must be stored in today’s neural networks ranges from tens of millions to a billion. The ability to implement larger networks would translate to better algorithmic performance on larger problems but would push the limits of available general-purpose or dedicated hardware. The continuing Moore’s law trend in integration density will gradually ease this constraint, but the research community is exploring more daring approaches. A simple two-terminal nonvolatile analog memory integrated on chip with the neural network nodes would increase the achievable integration den- sity by at least a"
+    },
+    {
+      "doc_name": "moore.pdf",
+      "page_number": 8,
+      "chunk_id": "moore_p0008_c0001",
+      "word_count": 350,
+      "text": "or dedicated hardware. The continuing Moore’s law trend in integration density will gradually ease this constraint, but the research community is exploring more daring approaches. A simple two-terminal nonvolatile analog memory integrated on chip with the neural network nodes would increase the achievable integration den- sity by at least a factor of 20 over what’s possible with SRAM. This would greatly reduce the area and power required to implement a network of a given com- plexity, or equivalently, enable a large increase in the complexity and capabilities of the networks that can be implemented.32 The research community is there- fore exploring the use of emerging memory devices and materials to store the connection strength as an analog value in a single memory device located near each computational node of the network.33 Memory technologies such as PCM, RRAM, and CBRAM appear to be well suited to this tight integration of memory with logic. Some still highly exploratory nanomagnetic devices also hold promise for the ef- ficient implementation of neural network circuit architectures.34 RRAM could also facilitate the de- velopment of neuromorphic systems, neural network architectures that continuously optimize synaptic weights (learn) while solving problems. (This ap- proach is distinct from the “train and then solve” approach of the community focused on execution of deep learning algorithms.) This ongoing research il- lustrates the broad possibilities and potential rewards for co-development and co-optimization of new de- vices and new architectures for computing. Supporting Research on New Devices and Architectures The Executive Order establishing the National Stra- tegic Computing Initiative (NSCI) lists five strategic objectives, the first being to accelerate delivery of a capable exascale computing system (https://www.white- house.gov/the-press-office/2015/07/29/executive- order-creating-national-strategic-computing-initiative). This objective can be achieved based on the contin- ued evolution of CMOS transistor technology and newer, rapidly commercializing technologies such as silicon photonics and 3D integration. However, an- other strategic objective of NSCI is to establish, over the next 15 years, a viable path forward for future high-performance computing systems even after the limits of current semiconductor technology are reached (the “post-Moore’s law era”). In other words, longer-term research on new devices and"
+    },
+    {
+      "doc_name": "moore.pdf",
+      "page_number": 8,
+      "chunk_id": "moore_p0008_c0002",
+      "word_count": 158,
+      "text": "and 3D integration. However, an- other strategic objective of NSCI is to establish, over the next 15 years, a viable path forward for future high-performance computing systems even after the limits of current semiconductor technology are reached (the “post-Moore’s law era”). In other words, longer-term research on new devices and architec- tures is needed now if we want to take computing beyond the exascale. Thus the National Science Foundation (NSF), a lead NSCI agency, and the Semiconductor Research Corporation, sponsored by companies in the micro- electronics industry, recently announced a daring new research program, Energy Efficient Computing: from Devices to Architectures (E2CDA; https://www. nsf.gov/funding/pgm_summ.jsp?pims_id=505212). Most of the initial research awards went to highly multidisciplinary teams, each of which is challenged with the demanding task of simultaneously exploring a new architecture for computing and developing a new hardware platform to implement that architec- ture. For example, one project will explore networks of coupled optical oscillators as a hardware platform"
+    },
+    {
+      "doc_name": "moore.pdf",
+      "page_number": 9,
+      "chunk_id": "moore_p0009_c0000",
+      "word_count": 350,
+      "text": "www.computer.org/cise 49 to emulate certain dynamical properties of biological neural networks. These properties are believed to be relevant to the still poorly understood ability of the brain to continuously learn while solving problems. E xciting new application areas from self-driving cars to the Internet of Things to health informat- ics will demand computation with energy efficiency orders of magnitude higher than the state of the art. Even though CMOS technology advancement as measured by clock speed has stopped, and progress in planar device density appears to be slowing, new applications35 will continue to drive innovation in computing (https://www.src.org/newsroom/reboot- ing-the-it-revolution.pdf). What will replace Moore’s law as the metronome of technology progress? Where should the new technology investments be placed? Based on ongoing trends in research and devel- opment, we see opportunities for dramatic advances based on the co-development and coordinated intro- duction of new devices, new 3D integration processes, and new architectures for computing. These op- portunities are largely complementary and some are broadly multiplicative. For example, if one or more emerging low-voltage devices reduce total system power, including the power to access memory, by a factor of 20, and architectural innovations in mem- ory access reduce total system power by a factor of 5, implementing both could conceivably reduce ac- tive power by a factor of 100. The foreseeable ­future will be less about shrinking the FET and more about the sequential introduction of increasingly diverse device technologies integrated in increasingly heterogeneous computer architectures optimized for performance and energy efficiency. Longer term, a vast landscape of research op- portunities remains to be explored, and the future of information technology still appears unbounded. As just one example, consider again the horizontal dotted line in Figure 1 indicating kT at room tem- perature, and consider the current explosive growth of research in quantum computing. Quantum computing requires quantum coherent circuits, in other words, circuits that are as isolated from the rest of the world as possible and therefore as close to perfectly energy conserving as possible. Quantum computing is still far from any substantive commer- cial impact, and early systems will require"
+    },
+    {
+      "doc_name": "moore.pdf",
+      "page_number": 9,
+      "chunk_id": "moore_p0009_c0001",
+      "word_count": 350,
+      "text": "quantum computing. Quantum computing requires quantum coherent circuits, in other words, circuits that are as isolated from the rest of the world as possible and therefore as close to perfectly energy conserving as possible. Quantum computing is still far from any substantive commer- cial impact, and early systems will require lots of power to run the refrigeration and the necessary er- ror correction infrastructure that protects the fragile quantum states. Still, current fundamental research provides a glimpse of the more distant possibilities. These include atomic-scale computational “devices” arranged in circuits that can maintain quantum coherence that’s “good enough” even at room tem- perature and above. Engineers could someday think with amusement about the days when computing below the “kT limit” was just a theoretical possibil- ity. We don’t know if that particular dream will be- come reality, but we’re certain that the approaching end of the Moore’s law era will mark a new begin- ning for information technology. Acknowledgments HSPW is supported in part by member companies of the Stanford Non-Volatile Memory Technology Research Initiative (NMTRI), member companies of the Stan- ford SystemX Alliance, the National Science Founda- tion (CISE [Awards #1059020, #0726791, #0702343], E3S S&T Center [Award #0939514], Expeditions in Computing [Award #1317560], E2CDA [Award #1640060]), and also in part by Systems On Nanoscale Information fabriCs (SONIC) and Function Accelerated nanoMaterial Engineering (FAME), two of the six SRC STARnet Centers, sponsored by MARCO and DARPA. References 1. G.E. Moore, “Cramming More Components onto Integrated Circuits,” Electronics, vol. 38, no. 8, 1965, pp. 1–14. 2. G.E. Moore, “Progress in Digital Integrated Elec- tronics,” Proc. Technical Digest Int’l Electron Devices Meeting, vol. 21, pp. 11–13, 1975. 3. H.D. Gilbert, ed., Miniaturization, Reinhold Publishing, 1961. 4. G.E. Moore, “Lithography and the Future of Moore’s Law,” SPIE, vol. 2438, 1995; http://proceedings. spiedigitallibrary.org/data/Conferences/SPIEP/ 54397/2_1.pdf. 5. R. Landauer, “Dissipation and Noise Immunity in Computation and Communication,” Nature, vol. 335, Oct. 1988, pp. 779–784. 6. R.H. Dennard et al., “Design of Ion-Implanted MOSFET’s with Very Small Physical Dimensions,” IEEE J. Solid-State Circuits, vol. 9, no. 5, 1974, pp. 256–268. 7. H. Sutter, “The Free Lunch Is"
+    },
+    {
+      "doc_name": "moore.pdf",
+      "page_number": 9,
+      "chunk_id": "moore_p0009_c0002",
+      "word_count": 105,
+      "text": "5. R. Landauer, “Dissipation and Noise Immunity in Computation and Communication,” Nature, vol. 335, Oct. 1988, pp. 779–784. 6. R.H. Dennard et al., “Design of Ion-Implanted MOSFET’s with Very Small Physical Dimensions,” IEEE J. Solid-State Circuits, vol. 9, no. 5, 1974, pp. 256–268. 7. H. Sutter, “The Free Lunch Is Over: A Fundamental Turn toward Concurrency in Software,” Dr. Dobbs J., vol. 30, no. 3, 2005; www.gotw.ca/publications/ concurrency-ddj.htm. 8. T.N. Theis and P.M. Solomon, “In Quest of the ‘Next Switch’: Prospects for Greatly Reduced Power Dissipation in a Successor to the Silicon Field Ef- fect Transistor,” Proc. IEEE, vol. 98, no. 12, 2010, pp. 2005–2014."
+    },
+    {
+      "doc_name": "moore.pdf",
+      "page_number": 10,
+      "chunk_id": "moore_p0010_c0000",
+      "word_count": 350,
+      "text": "The End of Moore’s Law 50 March/April 2017 9. Y. Taur et al., “CMOS Scaling into the nm Regime,” Proc. IEEE, vol. 85, no. 4, 1997, pp. 486–504. 10. D.J. Frank et al., “Device Scaling Limits of Si MOS- FETs and Their Application Dependencies,” Proc. IEEE, vol. 89, no. 3, 2001, pp. 259–288. 11. W. Haensch et al., “Silicon CMOS Devices beyond Scaling,” IBM J. Research and Development, vol. 50, July/Sept. 2006, pp. 339–361. 12. H.-S.P. Wong, “Beyond the Conventional Tran- sistor,” IBM J. Research and Development, vol. 46, Mar./May 2002, pp. 133–168. 13. K.J. Kuhn, “Considerations for Ultimate CMOS Scaling,” IEEE Trans. Electronic Devices, vol. 59, no. 7, 2012, pp. 1813–1828. 14. H. Esmaeilzadeh et al., “Dark Silicon and the End of Multicore Scaling,” IEEE Micro, May/June 2012, pp. 122–134. 15. S. Borkar and A. A. Chien, “The Future of Micropro- cessors,” Comm. ACM, vol. 54, no. 5, 2011, pp. 67–77. 16. T.-J. King Liu and K. Kuhn, eds., CMOS and Be- yond: Logic Switches for Terascale Integrated Circuits, Cambridge Univ. Press, 2015. 17. M.M.S. Aly et al., “Energy-Efficient Abundant- Data Computing: The N3XT 1,000X,” Computer, Dec. 2015, pp. 24–33. 18. H.-S.P. Wong and S. Salahuddin, “Memory Leads the Way to Better Computing,” Nature Nanotech- nology, vol. 10, no. 3, 2015, pp. 191–194. 19. S. Mueller et al., “Incipient Ferroelectricity in Al‐ Doped HfO2 Thin Films,” Advanced Functional Materials, vol. 22, no. 11, 2012, pp. 2412–2417. 20. H.-S.P. Wong et al., Stanford Memory Trends, tech. report, Stanford Univ., 2016; https://nano.stanford. edu/stanford-memory-trends. 21. B. Behin-Aein et al., “Proposal for an All-Spin Logic Device with Built-In Memory,” Nature Nanotech- nology, vol. 5, 2010, pp. 266–270. 22. S. Fusil et al., “Magnetoelectric Devices for Spin- tronics,” Ann. Rev. Materials Research, vol. 44, July 2014, pp. 91–116. 23. H.-Y. Chen et al., “HfOx Based Vertical RRAM for Cost-Effective 3D Cross-Point Architecture with- out Cell Selector,” Proc. IEEE Int’l Electron Devices Meeting, 2012, pp. 497–500. 24. M. Bruel, “The History, Physics, and Applications of the Smart-Cut Process,” MRS Bulletin, vol. 23, no. 12, 1998, pp. 35–39. 25. L. Clavelier et al., “Engineered Substrates for"
+    },
+    {
+      "doc_name": "moore.pdf",
+      "page_number": 10,
+      "chunk_id": "moore_p0010_c0001",
+      "word_count": 350,
+      "text": "Based Vertical RRAM for Cost-Effective 3D Cross-Point Architecture with- out Cell Selector,” Proc. IEEE Int’l Electron Devices Meeting, 2012, pp. 497–500. 24. M. Bruel, “The History, Physics, and Applications of the Smart-Cut Process,” MRS Bulletin, vol. 23, no. 12, 1998, pp. 35–39. 25. L. Clavelier et al., “Engineered Substrates for Fu- ture More Moore and More than Moore Integrated Devices,” Proc. Int’l Electron Devices Meeting, 2010, pp. 2–6. 26. M. Shulaker et al., “Carbon Nanotube Computer,” Nature, vol. 501, Sept. 2013, pp. 256–530. 27. K.S. Novoselov et al., “Two-Dimensional Atomic Crystals,” Proc. Nat’l Academy of Sciences, vol. 102, no. 30, 2005, pp. 10451–10453. 28. V.C. Cabezas and P. Stanley-Marbell, “Parallelism and Data Movement Characterization of Contemporary Ap- plication Classes,” Proc. 23rd Ann. ACM Symp. Parallel- ism in Algorithms and Architectures, 2011, pp. 95–104. 29. Y. LeCun, Y. Bengio, and G. Hinton, “Deep Learn- ing,” Nature, vol. 521, May 2016, pp. 436–444. 30. K. Ovtcharov et al., “Accelerating Deep Convolution- al Neural Networks Using Specialized Hardware,” Microsoft, 2015; www.microsoft.com/en-us/research/ publication/accelerating-deep-convolutional-neural- networks-using-specialized-hardware. 31. P.A. Merolla et al., “A Million Spiking-Neuron In- tegrated Circuit with a Scalable Communication Network and Interface,” Science, vol. 345, no. 6197, 2014, pp. 668–673. 32. S.B. Eryilmaz et al., “Device and System Level Design Considerations for Analog-Non-Volatile-Memory Based Neuromorphic Architectures,” Proc. IEEE Int’l Electron Devices Meeting, 2015, pp. 64–67. 33. D. Kuzum, S. Yu, and H.-S.P. Wong, “Synaptic Electronics: Materials, Devices and Applications,” Nanotechnology, vol. 24, no. 38, 2013, p. 38. 34. D. Fan et al., “Hierarchical Temporal Memory Based on Spin-Neurons and Resistive Memory for Energy-Efficient Brain-Inspired Computing,” IEEE Trans. Neural Networks and Learning Systems, Aug. 2015; doi:10.1109/TNNLS.2015.2462731. 35. L. Whitman, R. Bryant, and T. Kalil, “A Nano- technology-Inspired Grand Challenge for Future Computing,” blog, 25 Oct. 2015; https://www. whitehouse.gov/blog/2015/10/15/nanotechnology- inspired-grand-challenge-future-computing. Thomas Theis is a professor of electrical engineering at Co- lumbia University and executive director of the Columbia Nano Initiative. His research interests include emerging de- vices and computer architectures for more energy-efficient computing. Theis received a PhD in physics from Brown University. He’s an IEEE Fellow and a Fellow of the Ameri- can Physical Society."
+    },
+    {
+      "doc_name": "moore.pdf",
+      "page_number": 10,
+      "chunk_id": "moore_p0010_c0002",
+      "word_count": 126,
+      "text": "electrical engineering at Co- lumbia University and executive director of the Columbia Nano Initiative. His research interests include emerging de- vices and computer architectures for more energy-efficient computing. Theis received a PhD in physics from Brown University. He’s an IEEE Fellow and a Fellow of the Ameri- can Physical Society. Contact him at tnt2122@columbia.edu. H.-S. Philip Wong is the Willard R. and Inez Kerr Bell Professor in the School of Engineering at Stanford Uni- versity. His research aims at translating discoveries in science into practical technologies. His works have con- tributed to advancements in nanoscale science and tech- nology, semiconductor technology, solid state devices, and electronic imaging. Wong received a PhD in electri- cal engineering from Lehigh University. He’s an IEEE Fellow. Contact him at hspwong@stanford.edu."
+    },
+    {
+      "doc_name": "rules.pdf",
+      "page_number": 1,
+      "chunk_id": "rules_p0001_c0000",
+      "word_count": 350,
+      "text": "Decembre 2023 Initials of Lessee(s): ___________ 1 To benefit all residents and to ensure proper use of both the rented premises and the common areas, the Lessees (tenants) agree to comply with the following rules and regulations. These rules and regulations are an integral part of the Lessees’ lease it is important to carefully read and required to sign them. 1. ELECTED RESIDENCE The Lessee(s) elects a residence at the location mentioned in the lease (Section B of signed lease). The Lessee(s) accept to take possession of the premises no later than ten (10) days after the start date of the lease term (section C of lease). A maximum of two (2) people per bedroom are allowed to live in any apartment and a maximum of two (2) persons are allowed to live in any studio apartments. The residence will be occupied by a maximum of ________ (#) people. 2. PROPER USE AND RETURN OF THE PREMISES The Lessee(s) is required to make proper and conscientious use of the premises. The Lessee(s) must keep their apartment in a state of cleanliness. The Lessee(s) must notify the Landlord in writing as soon as possible of any defect in the appliances, plumbing, electrical or fire components provided. Any water leak that is not immediately reported to the administration may lead to the Lessee(s) being responsible for the damages regardless of the source of the water leak. The damages can worsen over time if not addressed immediately. The condition of the apartment will be determined during the initial move-in inspection and handover of the keys. Any deficiencies must follow the instructions stipulated on the inspection form. If no such documentation is available, or no deficiencies identified is reported within two 2 days of taking possession of the apartment, the Lessee(s) is presumed to have received the apartment in good condition at the beginning of the lease. This includes all appliances as well as the condition of the floors, ceilings, walls, bathrooms, kitchen cabinets, countertops and balconies (if applicable). Upon termination of the lease, the Lessee is bound to hand over the property in"
+    },
+    {
+      "doc_name": "rules.pdf",
+      "page_number": 1,
+      "chunk_id": "rules_p0001_c0001",
+      "word_count": 350,
+      "text": "have received the apartment in good condition at the beginning of the lease. This includes all appliances as well as the condition of the floors, ceilings, walls, bathrooms, kitchen cabinets, countertops and balconies (if applicable). Upon termination of the lease, the Lessee is bound to hand over the property in the same condition in which it was delivered minus normal wear and tear of the property. This includes the general condition of the apartment, cleanliness, as well as the appliances, equipment, fixtures, accessories, blinds (if applicable), furniture (if applicable) and movable property of any nature provided with the premises which belong to the Lessor. If any of the aforementioned items or any of their parts are damaged due to neglect or poor use by the Lessee(s), the Landlord reserves the cost equivalent for the repair or replacement by another of the same kind, at the sole cost of the Lessee(s). 3. PAYMENT OF RENT The Lessee(s) is obliged to pay to the Landlord or its representative the total rent on the first day (1st) of the month, payment to be made to the order of the company name stipulated on the lease (section A). Under no circumstances does the administration accept cash or credit card payments for rent, keys or any other services. The Lessee(s) has the option of making rent payments through Let.Us, an online platform provided by a third-party company. Let.Us offers a range of payment methods, including credit card payments (with an additional fee). Please note that the payment options on Let.Us are subject to change without prior notice. Any rent that is not paid on the first day of the month is considered late. Paying your rent frequently late can also lead to eviction even if no balance is due at the time of the court hearing at the Tribunal Administratif du Logement (TAL) Initials of Lessee(s): . 4. RETURNED PAYMENTS The Landlord will charge a twenty-five-dollar ($25) administration fee for any returned payment whatever the reason may be. After a second returned payment for any reason, the method of payment (section D) of the lease"
+    },
+    {
+      "doc_name": "rules.pdf",
+      "page_number": 1,
+      "chunk_id": "rules_p0001_c0002",
+      "word_count": 97,
+      "text": "hearing at the Tribunal Administratif du Logement (TAL) Initials of Lessee(s): . 4. RETURNED PAYMENTS The Landlord will charge a twenty-five-dollar ($25) administration fee for any returned payment whatever the reason may be. After a second returned payment for any reason, the method of payment (section D) of the lease will be amended to certified cheques or debit card payments only. 5. COMMERCIAL ACTIVITY Any commercial activity that involves visits from clients or partners is prohibited unless the Lessee(s) receives written consent from the Landlord and provides the Landlord with a proof of insurance to that effect."
+    },
+    {
+      "doc_name": "rules.pdf",
+      "page_number": 2,
+      "chunk_id": "rules_p0002_c0000",
+      "word_count": 350,
+      "text": "Decembre 2023 Initials of Lessee(s): ___________ 2 This interdiction also applies to, but is not limited to, the use of an apartment for daycare services, legal services, health services, therapeutic services, notary services, or other, whether there is compensation or not. 6. INSURANCE The Lessee(s) agrees to take out liability insurance (minimum of $1,000,000) and provide the landlord with proof of insurance at each lease renewal. The Lessee(s) will only receive the keys to the apartment after they have provided proof of effective insurance to the landlord and after all information has been verified and validated. Initials of Lessee(s): . 7. SIGNAGE AND APPEARANCE It is strictly forbidden to hang on apartment main doors, windows, balconies, or ceiling any object that could alter the appearance of the building (ex: notes, messages, bicycles, clotheslines, flags, carpets, symbols). The Lessee(s) cannot build nor install any sign, display, billboard, nor have them built or installed, either outside or inside their apartment if visible from outdoors. Displaying flags, slogans or political or religious messages, either in the windows, balcony, doors or any area noticeable from the outside is strictly prohibited. 8. SPRINKLERS The Lessee(s) must not hang anything from the sprinkler heads or manipulate them in any way. Any damage caused by doing this will be at the Lessee’s expense. The Lessee(s) must immediately advise the Landlord if they find a sprinkler head that is leaking in their apartment even the smallest amount of liquid. Failure to do so may render the Lessee(s) responsible for the costs to repair any damages. 9. KEYS, REMOTES AND LOCKS A lock or a mechanism that restricts apartment access to the landlord may not be installed or changed without the written consent from the Landlord. The Landlord will provide, upon the beginning of the lease, two (2) keys for all areas where access is needed, one (1) mailbox key and one (1) garage door remote per parking space rented, if applicable. The cost to replace a keycard is twenty-five dollars ($25) each, and ten dollars ($10) for a lost or additional mailbox key. If applicable, the cost to"
+    },
+    {
+      "doc_name": "rules.pdf",
+      "page_number": 2,
+      "chunk_id": "rules_p0002_c0001",
+      "word_count": 350,
+      "text": "for all areas where access is needed, one (1) mailbox key and one (1) garage door remote per parking space rented, if applicable. The cost to replace a keycard is twenty-five dollars ($25) each, and ten dollars ($10) for a lost or additional mailbox key. If applicable, the cost to replace a Medeco key is fifty dollars ($50) and the cost to replace a garage remote is one hundred dollars ($100). These fees are not considered as deposits but a non- refundable fee for the lost key or remote itself. If your electronic lock “beeps” several times when passing your key card, it means the batteries are low and need to be replaced by one of our team members. Please submit a maintenance request immediately to avoid having the batteries die leaving no access to your apartment. The Lessee(s) must return all remotes and keys in their possession at the end of their lease term. If keys and remotes are not returned, the Lessor(s) reserves the right to assess charges to the Lessee(s) for the cost of replacements. 10. HALLWAYS AND COMMON AREAS The Lessee(s) agrees to not use or allow the use of common areas for recreational use, loitering, meetings, parties, clubs or storage purposes. Canvassing, soliciting neighbors and door-to-door for any reasons are strictly always prohibited. Leaving personal effects, such as baby strollers, bicycles, sleds, shoes, shoe covers, umbrellas, carpets, etc. is prohibited in the common areas (corridors, stairways, building entrances etc.) and the Landlord reserves the right to remove any items without notice as this can be hazardous if the building requires an evacuation. 11. GARBAGE, RECYCLING AND COMPOST The administration reserves the right to verify the surveillance cameras to confirm the identity of any Lessee(s) who are not respecting these regulations. The Lessee(s) must place all garbage, waste/trash in airtight sealed garbage bags and deposit them in the garbage chute found on each floor. The building provides garbage and recycling disposal for items that will fit in a standard bin. Any items that do not fit into the garbage chute or the recycling bins (couches, shelves,"
+    },
+    {
+      "doc_name": "rules.pdf",
+      "page_number": 2,
+      "chunk_id": "rules_p0002_c0002",
+      "word_count": 98,
+      "text": "garbage, waste/trash in airtight sealed garbage bags and deposit them in the garbage chute found on each floor. The building provides garbage and recycling disposal for items that will fit in a standard bin. Any items that do not fit into the garbage chute or the recycling bins (couches, shelves, mattresses, TVs, dressers, large boxes, etc.), the removal must be done with an exterior company at the Lessee’s expense. It is the Lessee’s responsibility to organize the removal of the non-standard items and coordinate with the administration for the reservation of an elevator and/or loading dock if needed."
+    },
+    {
+      "doc_name": "rules.pdf",
+      "page_number": 3,
+      "chunk_id": "rules_p0003_c0000",
+      "word_count": 350,
+      "text": "Decembre 2023 Initials of Lessee(s): ___________ 3 If the Lessee(s) blocks the garbage chute by putting items that are too large in the chute they will be fined one hundred dollars ($100) each time we unblock the chute. The Lessee(s) must only put recyclable items in the green recycling bins. Any boxes must be cut and folded before being placed in the bins. Leaving anything (garbage or recycling) on the floor of the garbage chute room, on the floor of the recycling room or common areas is strictly prohibited. The Lessee(s) who does not respect this rule is subject to a one hundred dollars ($100) fine each time and will be contacted by the administration retrieve their items. The Lessee(s) are required to adhere to any provided instructions aimed at minimizing odors, preventing pests, and promoting a sustainable living environment. If composting is applicable at your building location, the Lessee(s) must familiarize themselves with the composting guidelines set by the municipality. 12. SMOKING LEGISLATION This entire building is strictly a non-smoking building, including the balconies, garages and common areas / amenities. Cigarettes, vaping devices, cigars, marijuana and any other drugs are not permitted in the building nor on the building premises. A fine of one hundred and fifty ($150) will be applied each time a Lessee(s) is caught smoking in the building. An application for eviction at the Tribunal Administratif du Logement will be filed for any violators of this rule. It is strictly forbidden to consume, cultivate, produce, or process cannabis or any form of drugs, whether illicit or not. This prohibition applies to the interior and exterior areas of the property, including but not limited to the dwelling, land, balconies, terraces and common areas. This restriction applies even if the Lessee(s) is a holder of a medical permit. Burning of any incense must be done cautiously and must not affect the common areas or neighbors. If the smell of any incenses negatively affects neighbors or the common areas the landlord reserves the right to advise the Lessee(s) in writing that they may no longer burn incense. Initials of"
+    },
+    {
+      "doc_name": "rules.pdf",
+      "page_number": 3,
+      "chunk_id": "rules_p0003_c0001",
+      "word_count": 350,
+      "text": "Burning of any incense must be done cautiously and must not affect the common areas or neighbors. If the smell of any incenses negatively affects neighbors or the common areas the landlord reserves the right to advise the Lessee(s) in writing that they may no longer burn incense. Initials of Lessee(s): . 13. SUBLETTING & ASSIGNMENT OF LEASE The Lessee(s) understands that they are renting the apartment for residential purposes only and agree not to sublet the apartment for any duration of time without the prior written consent of the Landlord. The Lessee(s) also understands that it is prohibited to advertise the apartment on any websites such as Airbnb, Booking.com, VRBO, HomeAway, etc. for sublets. If this regulation is not respected, it constitutes as a change of destination of the rented premises and a file will be opened at the Tribunal Administratif du Logement for eviction. Additionally, a denunciation will be made with the Ministère du Tourisme du Québec and Revenue Quebec for illegal lodging. If the Lessee(s) wish to transfer or sublet their apartment, they must submit an intent to sublet or sublease. The administration will inform the Lessee of the additional documents to provide for the approval process. The lessee must obtain the written consent by the administration within fifteen (15) days of submitting all the required documents. The Sublessee cannot be asked to pay a rent superior to what the Lessee Is paying the Lessor every month. The Lessee(s) will be subject to pay one hundred and fifty dollars ($150) for administration fees for each proposed lease transfer application. Initials of Lessee(s): . 14. ANTENNAS AND CABLING The Lessee(s) is prohibited from installing or having installed any antenna (ex: parabolic antennas, satellite dishes, etc.) or cabling on the balcony or façade of the building. The Lessee(s) is also prohibited from installing or having installed any other equipment that requires any hole drilling or any changes to the building. 15. PLUMBING The Lessee(s) acknowledges that the bathroom facilities are in good working condition and must advise the landlord of any defects found in the pipes or fittings. The"
+    },
+    {
+      "doc_name": "rules.pdf",
+      "page_number": 3,
+      "chunk_id": "rules_p0003_c0002",
+      "word_count": 117,
+      "text": "also prohibited from installing or having installed any other equipment that requires any hole drilling or any changes to the building. 15. PLUMBING The Lessee(s) acknowledges that the bathroom facilities are in good working condition and must advise the landlord of any defects found in the pipes or fittings. The Lessee(s) must also immediately advise the landlord of any water leak(s). If a drain becomes blocked or clogged due to the Lessee(s)' usage, it is the responsibility of the Lessee(s) to arrange for the necessary actions to unblock the drain at their own expense, such as contacting a plumber or utilizing a plunger. The Lessee(s) will be held liable for any maintenance requests that are deemed unnecessary."
+    },
+    {
+      "doc_name": "rules.pdf",
+      "page_number": 4,
+      "chunk_id": "rules_p0004_c0000",
+      "word_count": 350,
+      "text": "Decembre 2023 Initials of Lessee(s): ___________ 4 Any modifications or additions to the plumbing in the unit in any way is strictly prohibited. 16. BIDET EXTENSIONS/HANDHELD HOSES Installing a bidet extension/handheld hose to any source of water (toilet, sink, bathtub, etc.) in an apartment is strictly prohibited. Bidet extensions are the primary cause of water leaks and Lessees who do not respect this regulation will be held responsible for all damages as well as the cost to remove the hose by a certified plumber. Initials of Lessee(s): . 17. LEASEHOLD IMPROVEMENTS Should the Lessee(s) wish to add, remove or modify anything to the apartment, the Lessee(s) must obtain permission from the Landlord prior to undertaking the project. Approval from the landlord must be in written form and dated. The Lessee(s) agrees not to put up tapestry nor wallpaper, nor to use another paint colour without the Landlord's prior written authorization. Ceilings' original colour must be kept. The Lessee(s) must preserve the original state of unpainted surfaces. If the Lessee(s) received consent to paint the walls, they must be painted back to the original colour at the end of the lease. The Lessee(s) cannot install carpeting in the apartment, only area rugs are permitted. The Lessee(s) cannot drill into the concrete columns, metal frames of the windows or the ceilings. If a Lessee(s) wishes to wall-mount a tv they must drill into the metal studs using a metal detector. Any damage will be at the Lessee(s) expense. Stickers, LED strips or gluing mirrors to walls or windows are prohibited. 18. BALCONIES & WINDOW COVERINGS Only practical and/or decorative articles such as drapes, curtains or blinds will be accepted. Hanging of bed sheets, newspaper and towels as improvised drapes is prohibited. All window coverings should be a neutral colour to maintain the integrity of the building. The Lessees acknowledge that blinds are not included as part of the lease agreement and accept responsibility for any costs associated with their repair or replacement. Balconies must be always kept clean. Balconies should not be overloaded nor used as storage space. The drying of clothing"
+    },
+    {
+      "doc_name": "rules.pdf",
+      "page_number": 4,
+      "chunk_id": "rules_p0004_c0001",
+      "word_count": 324,
+      "text": "integrity of the building. The Lessees acknowledge that blinds are not included as part of the lease agreement and accept responsibility for any costs associated with their repair or replacement. Balconies must be always kept clean. Balconies should not be overloaded nor used as storage space. The drying of clothing on balconies is also prohibited. It is prohibited to feed the birds or animals from the balconies. Barbecues of any kind are prohibited in the building (gas, propane, electric, charcoal, etc..). Lessee(s) should not water their plants on their balconies and cause water to go onto the neighboring balconies. Plants that hang to or from the balcony railing are strictly prohibited. Lessee(s) should not throw anything from their balcony causing danger below. Any umbrellas or items that may fly off a balcony due to wind are the Lessee’s responsibility and any damages that may result from this are also the Lessee’s responsibility. 19. ANIMALS The Lessee(s) must send a picture(s) of any pets they have to the Landlord via email for written approval prior to the lease signing. If a picture is not sent for approval the Landlord reserves the right to have the pet removed from the premises or file for eviction. Only small cats and small dogs will be accepted (a small dog that you can carry in your arms). Large animals, reptiles, insects and wild animals are not permitted within the premises. Animals are not permitted in the amenities of the building (pool, gym, terraces, lounges, etc.) Should other Lessee(s) complain about the animal on multiple occasions, the owner may be required to rehome the pet(s) to maintain order and peace in the building. The Lessee(s) will repair any damage caused by the animal(s) to the walls, doors, floors or appliances before leaving the premises. Animals must always be on a leash or in a Lessee’s arms while in the common areas including the garage, lobby, elevators belonging to the building."
+    },
+    {
+      "doc_name": "rules.pdf",
+      "page_number": 4,
+      "chunk_id": "rules_p0004_c0002",
+      "word_count": 24,
+      "text": "always be on a leash or in a Lessee’s arms while in the common areas including the garage, lobby, elevators belonging to the building."
+    },
+    {
+      "doc_name": "rules.pdf",
+      "page_number": 5,
+      "chunk_id": "rules_p0005_c0000",
+      "word_count": 350,
+      "text": "Decembre 2023 Initials of Lessee(s): ___________ 5 It is strictly forbidden to throw the cat litter into any toilets or drains. 20. NOISE LEVEL RESTRICTIONS Excessive noise is not permitted at any time. The Lessee(s) shall respect the rights of all other Lessee(s) of the building with peace and quiet and will not disturb any of them unreasonably by either shouting, or any excessive noise, music, base sound, radios, or televisions. It is forbidden to play a musical instrument between the hours of 11:00pm and 7:00am. 21. VISITORS The Lessee(s) are responsible for the behavior of all their guests or visitors, adults and children. The guests or visitors must respect the same building regulations signed by the Lessee(s). The Lessee(s) is responsible to pay for any damages resulting from the conduct of their guests or visitors. 22. LIGHT BULBS The Landlord provides light bulbs for light fixtures at the beginning of the Lease term. If the Lessee(s) chooses to replace any light bulb(s), they must ensure that the new light bulb they are installing has the same specifications of WATTS as the original light bulb. If the Lessee(s) chooses to change or remove the light fixtures supplied with the apartment, the Lessee(s) must replace them with the original fixtures present at the delivery of the apartment at the end of their lease. 23. COMMUNICATION WITH THE ADMINISTRATION The best way to contact the administration is by email (unless it is an emergency i.e., water leak or fire). This administration does not make any verbal agreements. Any agreements relating to any conditions or terms of a lease must always be made in writing. Maintenance requests must be submitted on the online portal via the Summit Property Management website (see regulation #25). If a Lessee(s) changes their phone number and/or email address, they must advise the Landlord in writing as soon as possible to keep an updated file. If the Lessee(s) changes any contact info and does not advise the Landlord, the Landlord is not responsible for any missed communications to the Lessee(s) and the contact Information on the lease Is considered"
+    },
+    {
+      "doc_name": "rules.pdf",
+      "page_number": 5,
+      "chunk_id": "rules_p0005_c0001",
+      "word_count": 338,
+      "text": "they must advise the Landlord in writing as soon as possible to keep an updated file. If the Lessee(s) changes any contact info and does not advise the Landlord, the Landlord is not responsible for any missed communications to the Lessee(s) and the contact Information on the lease Is considered the official contact information for the Lessee(s). The Lessee(s) consent to the Landlord's utilization of Pronotif, a third-party communication platform, as an official method of communication. 24. VIOLENCE AND VANDALISM All abusive, disorderly, violent, or harassing conduct by Lessee(s), including but not limited to abusive or foul language, sexually explicit behavior towards a Lessee(s) or our employees is prohibited. Any Lessee(s) who do not respect the building personnel will be required to make an appointment to meet with them for any type of requests. Additionally, police authorities may be contacted depending on the nature of the issue. Likewise, vandalism of any kind by a Lessee(s) or their guests on or to the Landlord’s property is prohibited and any costs to repair such damages will be the responsibility of the Lessee(s) and necessary authorities will be implicated if necessary. 25. MAINTENANCE REQUESTS There is only one way to submit a maintenance request. All maintenance requests must be submitted online in writing to the landlord by using the following link: www.summitmanagement.ca/maintenance. Complete the form for your corresponding building and include specifics of the problem in the request, pictures if applicable, and specify when we can access your apartment (if not anytime). A picture or video is recommended to better understand the nature of the request. The Superintendent’s working hours are Monday to Friday from 7:00am to 3:30pm, excluding holidays. 26. RESIDENT PORTAL The Lessee(s) are required to use the Summit Property Management residential portal not only for maintenance requests but for various purposes such as requesting new keys, reserving elevators, updating or adding information to the intercom. Please be aware that the intercom system only supports local phone numbers, and the name field is limited to 15 characters including spaces."
+    },
+    {
+      "doc_name": "rules.pdf",
+      "page_number": 5,
+      "chunk_id": "rules_p0005_c0002",
+      "word_count": 38,
+      "text": "purposes such as requesting new keys, reserving elevators, updating or adding information to the intercom. Please be aware that the intercom system only supports local phone numbers, and the name field is limited to 15 characters including spaces."
+    },
+    {
+      "doc_name": "rules.pdf",
+      "page_number": 6,
+      "chunk_id": "rules_p0006_c0000",
+      "word_count": 350,
+      "text": "Decembre 2023 Initials of Lessee(s): ___________ 6 The portal can be accessed by visiting the following link: www.summitmanagement.ca/resident-portal 27. LANDLORD RIGHT TO VISIT The administration reserves the right to inspect the apartment at any time during the lease with 24 hours’ notice to ensure that all rules and regulations are respected. 28. PARKING / LOCKERS Only one private passenger vehicle (car or motorcycle) may be parked in the space assigned to a Lessee(s). The Lessee(s) may not use parking spaces reserved for other Lessee(s) of the building including the Hotel (if applicable). If a Lessee(s) uses the Hotel parking, they will have their car booted and possibly towed at their own expense. The Lessee(s) must ensure that they park their vehicle(s) in their designated space(s) only. The Lessee(s) are not permitted to sublease their parking space independently. All parking space rentals must be coordinated exclusively through the administration. The Lessee(s) agrees not to utilize their parking space for storage purposes. Any items left in the parking space will be subject to disposal without further notice. The Lessee(s) also agrees not to use their parking space for vehicle repair or maintenance purposes. Nail studded tires are always prohibited in all garages. All vehicles must be always kept in good condition; the Lessee(s) must make sure that no oils or substances leak from the vehicle so as to avoid causing damages to the pavement, membrane and garage in general. Should the Lessee(s) fail to comply to these rules, the Landlord will have the right to cancel the lease for the parking area and claim the cost for the repair of the damages. Occupying a parking space is at the Lessee’s risk; therefore, the Lessee(s) must have an insurance policy to cover adequately all losses. The Landlord assumes no responsibility for any damage or loss caused to the Lessee’s vehicle or its contents parked in the underground parking lot of the building. The speed limit in the parking garage is 10km/h. If the Lessee(s) hits the garage door, the damages caused by the Lessee(s) will be at their expense. The Lessees can only"
+    },
+    {
+      "doc_name": "rules.pdf",
+      "page_number": 6,
+      "chunk_id": "rules_p0006_c0001",
+      "word_count": 350,
+      "text": "or loss caused to the Lessee’s vehicle or its contents parked in the underground parking lot of the building. The speed limit in the parking garage is 10km/h. If the Lessee(s) hits the garage door, the damages caused by the Lessee(s) will be at their expense. The Lessees can only use the locker(s) that has been assigned to them by the Administration. The locker area is strictly prohibited for storing food or perishable items. Lessees are responsible for placing items stored in the locker rooms on an elevated platform. It is the Lessee's responsibility to secure their locker using their own lock. Any items left outside the designated locker cages or occupying unassigned spaces are deemed abandoned and may be discarded without prior notice. 29. ELECTRICAL OUTLETS IN COMMON AREAS All electrical outlets located on any of the garage levels or common areas in general are for administration use only. Using electrical outlets for uses such as washing and charging vehicles is prohibited. If use is necessary, please speak to the administration for more information about electrical outlets located in the garage. If a Lessee would like to have an electric car charger installed for their car it must be done with the written approval from the administration. The Landlord will then coordinate the installation process with its designated supplier. There is a one-time fixed, non- reimbursable fee of five hundred ($500) plus applicable taxes for the installation and a monthly fee of thirty-five dollars ($35) to be paid with the rent, at the first month of every month to the landlord for the use of an electrical outlet to charge a vehicle. The Lessee acknowledges that all cabling and modifications become the property of the landlord with exception of the electrical borne if it is provided by the tenant to the Landlord for installation. 30. ROLLER BLADES/BICYCLES The use of roller blades is prohibited inside the building. These must be put on and taken off outside of the building. The Lessee(s) who own a bicycle must only store it in the bicycle storage area designated for our Lessees, or"
+    },
+    {
+      "doc_name": "rules.pdf",
+      "page_number": 6,
+      "chunk_id": "rules_p0006_c0002",
+      "word_count": 120,
+      "text": "to the Landlord for installation. 30. ROLLER BLADES/BICYCLES The use of roller blades is prohibited inside the building. These must be put on and taken off outside of the building. The Lessee(s) who own a bicycle must only store it in the bicycle storage area designated for our Lessees, or their storage locker. All bicycles left on the bicycle racks must be identified with the Lessee(s) name and/or apartment number. Any unidentified bicycles may be removed by the administration. The landlord is not responsible for any damage, loss or theft of a Lessee’s bicycle(s). Bicycles should never be stored on the hotel's reserved floors (if applicable). The hotel reserves the right to remove bicycles that don’t belong to their clients."
+    },
+    {
+      "doc_name": "rules.pdf",
+      "page_number": 7,
+      "chunk_id": "rules_p0007_c0000",
+      "word_count": 350,
+      "text": "Decembre 2023 Initials of Lessee(s): ___________ 7 31. FIRE SAFETY The Lessee(s) is obliged to respect all fire and health regulations enforced by the municipality as well as insurance companies. The Lessee(s) is strictly forbidden to store in the premises or anywhere else in the building, gas, benzene, propane, varnish, and any other dangerous or explosive substances. The Lessee(s) may not use or store in the apartment any substance that constitutes or could create a fire or explosive hazard this could increase the landlord's insurance premiums without the landlord's prior written authorization. The Lessee(s) must maintain the smoke detectors located in the rented apartment in good working condition and correspond to all municipal laws. Under no circumstances may the smoke detectors be removed, covered, relocated, or tampered with. If applicable, the Lessee(s) must replace the batteries of the smoke detectors when necessary. 32. HEATING, VENTILATION AND AIR CONDITIONNING (HVAC) The Lessee(s) must always heat the premises to a reasonable temperature to avoid the freezing of the pipes or any other problem of the same nature. The Lessee(s) must verify that the windows and/or doors of the premises are closed when using the heating or cooling system. The Lessee(s) will be held responsible if insufficient heating or an open door or window in the premises causes damage by rain or frozen pipes. The Lessee(s) acknowledge that the air conditioning (A/C) is provided from May 1st to September 30th each year. The apartment's temperature range is regulated to maintain a minimum of 21 degrees and a maximum of 26 degrees Celsius (except for prolonged exposure to direct sunlight). It is the Lessee(s)' responsibility to regularly check and maintain their apartment's air filters. If a filter replacement is required, please refer to rule #25 and submit a maintenance request accordingly. 33. AMENITIES The use of the amenities is at the user’s risk. The Landlord is free of any responsibility towards the Lessee(s) and the Lessee(s) releases the Landlord of any claims. The Lessee(s) must always respect the written rules of the amenities that are posted. All Lessees and their guests must respect the"
+    },
+    {
+      "doc_name": "rules.pdf",
+      "page_number": 7,
+      "chunk_id": "rules_p0007_c0001",
+      "word_count": 350,
+      "text": "use of the amenities is at the user’s risk. The Landlord is free of any responsibility towards the Lessee(s) and the Lessee(s) releases the Landlord of any claims. The Lessee(s) must always respect the written rules of the amenities that are posted. All Lessees and their guests must respect the closing hours of the amenities. It is understood by the Lessee(s) that any outdoor terrace will be closed during the autumn/winter months. Details of the closure will be determined at the discretion of the Landlord and the Lessee(s) will be advised of these by written notice on the doors giving access to the terrace. Animals are not permitted in the amenities of the building (pool, gym, terraces, lounges, etc.) Smoking is strictly prohibited on the terrace and around or in the pool and all other amenities. All drinks enjoyed on the terrace must not be in glasses or glass bottles of any kind. Only plastic cups or plastic bottles are permitted. It is strictly prohibited to consume alcoholic beverages of any nature in the amenities. It is forbidden to play music on loudspeakers in the amenities. All equipment, and furniture are the property of the landlord and any damage caused will be repaired or replaced by the Lessee(s) responsible for said damage. It is forbidden to remove or borrow any items or furniture in the common areas. It is forbidden to run around the pool, splash water, dive into the pool and throw objects of any kind in the pool. All children aged thirteen (13) and under must always be accompanied by an adult. They cannot use the amenities without adult supervision. It is forbidden to use any soaps, shampoos or conditioners in the pool and/or jacuzzi. It is required to always wear suitable attire when utilizing the amenities. For example, when using the pool, a bathing suit is required, and when using the gym, a shirt and running shoes must be worn. A maximum of two (2) visitors are permitted per apartment in all the amenities of the building. Guests must always be accompanied by a Lessee of the"
+    },
+    {
+      "doc_name": "rules.pdf",
+      "page_number": 7,
+      "chunk_id": "rules_p0007_c0002",
+      "word_count": 55,
+      "text": "example, when using the pool, a bathing suit is required, and when using the gym, a shirt and running shoes must be worn. A maximum of two (2) visitors are permitted per apartment in all the amenities of the building. Guests must always be accompanied by a Lessee of the building when using the amenities."
+    },
+    {
+      "doc_name": "rules.pdf",
+      "page_number": 8,
+      "chunk_id": "rules_p0008_c0000",
+      "word_count": 350,
+      "text": "Decembre 2023 8 34. DELIVIERIES / PACKAGES Due to limited storage space, the maximum depth, height or length of a package that can be received at any reception desk (if applicable) is 20 inches (50.8cm). Any package that is larger than this should be directly received by the Lessee. If the Lessee is not present to receive a large package, the package will not be accepted and will be returned to the sender. All packages left at the reception must be recuperated within one week of the delivery date or they may be returned to the sender (unless it is food which may be thrown away). All food deliveries of any kind (Uber, Goodfood, Freshii, etc..) must be recuperated within 24 hours to not have food smelling or rotting in the package storage areas. The administration reserves the right to throw away any food deliveries that are not picked up after 24 hours. The administration has no obligation to call or email a Lessee to notify them that a package has been received. Any furniture deliveries, whether moving in or out of the building, must be coordinated with the administration office to ensure an elevator is reserved and protected for the delivery. The administration requires a minimum of 48 hours’ notice for any elevator reservation and is always subject to availability. It is strictly forbidden to move large objects in or out of the building without the landlord’s consent and reserving an elevator. 35. CINEMA ROOM (IF APPLICABLE) The Lessee(s) must reserve the cinema room with the Building Manager and leave a deposit of two hundred and fifty hundred dollars ($250). The Building Manager will show the Lessee(s) how to use the equipment prior to the reserved date. The Lessee(s) must leave the cinema room clean and in good working condition. The Building Manager will examine the cinema room before giving the deposit back to the Lessee(s). If the cinema room is not left in the same condition it was delivered in, the Landlord may keep the deposit to cover any repair or cleaning fees. ALL PARTIES ACKNOWLEDGE AND AGREE"
+    },
+    {
+      "doc_name": "rules.pdf",
+      "page_number": 8,
+      "chunk_id": "rules_p0008_c0001",
+      "word_count": 130,
+      "text": "condition. The Building Manager will examine the cinema room before giving the deposit back to the Lessee(s). If the cinema room is not left in the same condition it was delivered in, the Landlord may keep the deposit to cover any repair or cleaning fees. ALL PARTIES ACKNOWLEDGE AND AGREE HAVING READ, EXAMINED, UNDERSTOOD AND APPROVED ALL CLAUSES OF THIS ADDENDUM TO THE LEASE. THE LESSEE ACKNOWLEDGES HAVING RECEIVED ALL USEFUL AND NECESSARY INFORMATION REQUIRED IN MAKING THE DECISIONS ESSENTIAL TO COMPLYING WITH THE PRESENT ADDENDUM TO THE LEASE. FAILURE TO COMPLY WITH THE ESTABLISHED RULES MAY RESULT IN THE OPENING OF A FILE AT THE TRIBUNAL ADMINISTRATIF DU LOGEMENT. Signed at on the, _____________________________________ (CITY, PROVINCE) DD/MM/YYYY _________________________________________ __________________________________________ Lessee Signature Lessee Name _________________________________________ __________________________________________ Lessee Signature Lessee Name"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 1,
+      "chunk_id": "test_p0001_c0000",
+      "word_count": 68,
+      "text": "ECSE324 : Computer Organization Memory Chapter 8 Brett H. Meyer Fall 2025 Revision history: Warren Gross – 2017 Christophe Dubach – W2020, F2020, F2021, F2022, F2023, F2024 Brett H. Meyer – W2021, W2022, W2023, W2024, F2025 Some material from Hamacher, Vranesic, Zaky, and Manjikian, Computer Organization and Embedded Systems, 6 th ed, 2012, McGraw Hill, and “Introduction to the ARM Processor using Altera Toolchain.” Timestamp: 2025/11/05 16:59:00 1"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 2,
+      "chunk_id": "test_p0002_c0000",
+      "word_count": 36,
+      "text": "Disclaimer It is possible (and even likely) that I will (sometimes) make mistakes and give incorrect information during the live lectures. If you have any doubts, please check the textbook, or ask for clarification online. 2"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 7,
+      "chunk_id": "test_p0007_c0000",
+      "word_count": 69,
+      "text": "What is Memory? What is Storage? What is the difference between memory and storage? How do they interact? source: www.ifixit.com iPad Air LTE board Elpida 1 GB LPDDR3 SDRAM memory: volatile (temporary) space for data that loses its contents when powered off; addressable Toshiba 16 GB NAND Flash storage: non-volatile (permanent) space for data; only accessible through the OS What are the different technologies used to implement memory? 6"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 10,
+      "chunk_id": "test_p0010_c0000",
+      "word_count": 58,
+      "text": "Random Access Memory (RAM) There are two key metrics (amongst others) used to describe memory: • Memory access time: the time from initiation to completion of a word or byte transfer • Memory cycle time: the minimum time between initiation of successive transfers Random access memory (RAM) means that access time is independent of the accessed location. 8"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 13,
+      "chunk_id": "test_p0013_c0000",
+      "word_count": 108,
+      "text": "Static RAM Static RAM (SRAM) is made out of CMOS transistors. Gate Source Drain Body p Gate Oxide n n source: VectorVoyagerPNG version: user:rogerb, CC BY-SA 3.0, via Wikimedia Commons n-type Gate Source Drain Body n Gate Oxide p p source: VectorVoyagerPNG version: user:rogerb, CC BY-SA 3.0, via Wikimedia Commons p-type • SRAM is volatile: it retains state as long as power is applied • SRAM is fast, but expensive: access time is typically a few ns, but each bit requires six transistors • SRAMs are typically no larger than a few a Mbit • Today, SRAMs often∗implement on-chip “cache” or “scratch-pad” memories, but not main memory 10"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 14,
+      "chunk_id": "test_p0014_c0000",
+      "word_count": 116,
+      "text": "Static RAM Static RAM (SRAM) is made out of CMOS transistors. Gate Source Drain Body p Gate Oxide n n source: VectorVoyagerPNG version: user:rogerb, CC BY-SA 3.0, via Wikimedia Commons n-type Gate Source Drain Body n Gate Oxide p p source: VectorVoyagerPNG version: user:rogerb, CC BY-SA 3.0, via Wikimedia Commons p-type • SRAM is volatile: it retains state as long as power is applied • SRAM is fast, but expensive: access time is typically a few ns, but each bit requires six transistors • SRAMs are typically no larger than a few a Mbit • Today, SRAMs often∗implement on-chip “cache” or “scratch-pad” memories, but not main memory ∗Except, of course, when main memory is small. 10"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 17,
+      "chunk_id": "test_p0017_c0000",
+      "word_count": 90,
+      "text": "Dynamic RAM Dynamic RAM (DRAM) is also volatile, but: without refreshing, will lose state even when powered. SRAM is self-reinforcing: cross-coupled inverters hold state when powered. DRAM is not: a single capacitor leaks its contents within 10s of ms; DRAM must be read periodically (refreshed) to preserve its state. • DRAM is slower than SRAM, but cheaper: the DRAM cell is simpler, and DRAM is much denser than SRAM • DRAM arrays can be quite large, up to Gbits • DRAM is often used to implement off-chip main memory 13"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 18,
+      "chunk_id": "test_p0018_c0000",
+      "word_count": 30,
+      "text": "DRAM Bit Cell A DRAM cell is storing a ‘1’ when the voltage across C is VDD∗. The charge in C leaks through T even when T is off. 14"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 19,
+      "chunk_id": "test_p0019_c0000",
+      "word_count": 41,
+      "text": "DRAM Bit Cell A DRAM cell is storing a ‘1’ when the voltage across C is VDD∗. The charge in C leaks through T even when T is off. ∗In practice, voltages less than VDD are recognized as ‘1’, too. 14"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 20,
+      "chunk_id": "test_p0020_c0000",
+      "word_count": 112,
+      "text": "Reading DRAM Because DRAM is built for density, out of the smallest circuit elements possible, accesses are optimized for speed where possible. • When read, a sense amplifier (sense amp) connected to the bit line detects if the charge in the capacitor is above a threshold • If above threshold, the sense amp drives the bit line to VDD (‘1’), recharging the capacitor. • If below threshold, the sense amp pulls the bit line to GND (‘0’), discharging the capacitor. Reading a DRAM cell refreshes its contents. Note that an entire row is read and refreshed at the same time. To refresh the entire DRAM, each row must be periodically read. 15"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 21,
+      "chunk_id": "test_p0021_c0000",
+      "word_count": 50,
+      "text": "DRAM Refresh Overhead Assume that each row needs to be refreshed every 64 ms, that the minimum time between two row accesses is 50 ns, and that all rows are refreshed in 8192 cycles. Read/write operations have to be delayed until refresh is finished. What is the refresh overhead? 16"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 22,
+      "chunk_id": "test_p0022_c0000",
+      "word_count": 21,
+      "text": "Memory shapes: e.g., 1024x1 RAM using 32x32 cell array Why is it preferrable to have a square memory cell array? 17"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 23,
+      "chunk_id": "test_p0023_c0000",
+      "word_count": 55,
+      "text": "256 Mb Asynchronous DRAM (32M x 8) The 25-bit address is broken into 14 bits for row select, 11 for column. • First, A24−11 is driven, and RAS asserted, reading a row. • Then, A10−0 is driven, and CAS asserted, selecting a byte. RAS, CAS, and refresh are managed by an external memory controller. 18"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 24,
+      "chunk_id": "test_p0024_c0000",
+      "word_count": 21,
+      "text": "Time diagram example: assuming that row 4, column 3 contains 42. CS R/W' RAS' CAS' Addr 0..0100(4) 0..0011(3) Data 00101010(42) 19"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 25,
+      "chunk_id": "test_p0025_c0000",
+      "word_count": 76,
+      "text": "Fast Page Mode • In the preceding example, each read accesses (and refreshes) all 16,384 cells in the addressed row. • Only 8 bits are transferred, however. • For more efficient access to data in the same row (page), latches in sense amps buffer cell contents. • Subsequent reads to the same row only require a new column address and CAS strobe. • This is called fast page mode and it speeds up block transfers. 20"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 26,
+      "chunk_id": "test_p0026_c0000",
+      "word_count": 41,
+      "text": "Synchronous DRAM • Synchronous DRAM (SDRAM) integrates an on-chip memory controller • A clock helps generate internal timing signals (i.e., RAS and CAS) • Refresh is also built-in • The “dynamic” nature of the chip is invisible to the user 21"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 27,
+      "chunk_id": "test_p0027_c0000",
+      "word_count": 64,
+      "text": "Efficient Block Transfers SDRAM can operate in different modes, which determines how signals are generated internally. • E.g., burst mode automatically accesses consecutive locations in memory. • Column address and CAS are asserted for one cycle. • SDRAM circuitry increments the column counter internally for each additional access. A burst of length 4; RAS delay of 2 cycles; CAS delay of 1 cycle. 22"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 28,
+      "chunk_id": "test_p0028_c0000",
+      "word_count": 85,
+      "text": "Memory Latency and Bandwidth • Memory latency (ns) is time from initiation to when the first word of a block transfer is on Data. • The time between subsequent accesses to consecutive words is much shorter. • Memory bandwidth (bps) measures the maximum rate at which data may be transferred. Latency is 5 cycles. If the clock is 500 MHz, the latency is 5 x 1/500e6 = 10 ns. The remaining three words in the transfer are read at one word every 2 ns. 23"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 29,
+      "chunk_id": "test_p0029_c0000",
+      "word_count": 47,
+      "text": "Double-Data-Rate (DDR) SDRAM Modern SDRAM uses both rising and falling edges of the clock (“double data rate”). E.g., DDR4 has a clock of 2133 MHz, and can support up to 2400 M transfers per second. 8 GByte DDR4-2133 ECC 1.2 V RDIMM (Registered dual-inline memory module) 24"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 30,
+      "chunk_id": "test_p0030_c0000",
+      "word_count": 20,
+      "text": "Multi-chip Memories Multiple smaller memories can be integrated to create a larger memory. E.g., a 2M x 32 SRAM: 25"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 32,
+      "chunk_id": "test_p0032_c0000",
+      "word_count": 68,
+      "text": "Non-volatile Memories Non-volatile memories (NVM) are essential for today’s embedded systems. NVM • retain their contents even when unpowered; and, • are slower than volatile memories, and require special procedures for write accesses. • NVM are usually used for long-term storage: e.g., • code and related data in embedded systems (addressable memory), and • solid state drives (SSD) when more storage is needed (managed by the OS) 26"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 34,
+      "chunk_id": "test_p0034_c0000",
+      "word_count": 88,
+      "text": "PROM, EPROM, and EEPROM A programmable ROM (PROM) is written once, at manufacturing time, and cannot be later modified: e.g., a fuse is burned out with a large current. Other types of ROM can be erased and re-written in the field. • An erasable programable ROM (EPROM) uses a special transistor instead of a fuse. • Injecting charge allows the transistor to turn on. • Erasure requires UV light exposure to remove all charge. • An electrically erasable programmable ROM (EEPROM) supports the selective erasure of cells. 28"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 35,
+      "chunk_id": "test_p0035_c0000",
+      "word_count": 60,
+      "text": "Flash Memory Flash is a high-density, low-power, low-cost, and very widely adopted NVM. • Flash cells are designed to be erased in larger blocks, increasing density • Writing individual cells requires reading a block, erasing it, and writing it back with changes • Flash cells wear out: wear leveling distributes writes to avoid wearing out some cells before others 29"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 37,
+      "chunk_id": "test_p0037_c0000",
+      "word_count": 50,
+      "text": "Direct Memory Access CPU overhead for block transfers is high: an address calculation, and load/store instruction, per byte or word. • A DMA controller is an I/O device that manages block transfers between memory and other devices. • The CPU initiates the transfer, which completes without further CPU involvement. 30"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 38,
+      "chunk_id": "test_p0038_c0000",
+      "word_count": 62,
+      "text": "DMA Controller DMA controllers may be shared; individual I/O devices may also have DMA controllers. • CPU writes control registers (starting address, count, R/W), and initiates transfer. • The controller keeps track of progress with a counter. • An interrupt can be used to signal transfer completion. • DMA can also be invoked to make repeated transfers triggered by a timer. 31"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 40,
+      "chunk_id": "test_p0040_c0000",
+      "word_count": 56,
+      "text": "The Memory Problem Problem: we want a very large, very fast memory. • DRAM can be large, but is slow. • SRAM can be fast, but not large. Solution: use both DRAM and SRAM such that the memory appears to the CPU to be large, and fast. The solution should be transparent to the programmer. 32"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 42,
+      "chunk_id": "test_p0042_c0000",
+      "word_count": 83,
+      "text": "Unlimited amounts of fast memory? The memory problem is as as old modern computing. “Ideally one would desire an indefinitely large memory ca- pacity such that any particular...word would be immediately available...We are...forced to recognize the possibility of con- structing a hierarchy of memories, each of which has greater capacity than the preceding but which is less quickly acces- sible.” A. W. Burks, H. H. Goldstine, and J. von Neumann, “Preliminary Discussion of the Logical Design of an electronic computing instrument”, 1946. 34"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 43,
+      "chunk_id": "test_p0043_c0000",
+      "word_count": 59,
+      "text": "Memory Hierarchy We create the illusion of large, fast memory by keeping a copy of (caching) frequently used data in a small memory (cache); accesses to cached data (fast) do not require accesses to memory (slow). • Programmers use load and store instructions as usual • Specialized hardware manages the movement of data between memory and the cache 35"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 44,
+      "chunk_id": "test_p0044_c0000",
+      "word_count": 79,
+      "text": "Memory Hierarchy Memory hierarchy design matters to hardware engineers: • Different systems call for different amounts of memory • Different manufacturing technologies mean different amounts of delay for memory accesses • Memory hierarchy must be carefully tuned for each system Memory hierarchy design matters to software engineers: • Memory hierarchy cannot hide all memory access delay • Delay is hidden better for some access patterns than others • Understanding memory hierarchy makes it easier to write fast software 36"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 45,
+      "chunk_id": "test_p0045_c0000",
+      "word_count": 28,
+      "text": "Memory Hierarchy Modern memory hierarchies incorporate multiple levels of cache, which may be split into instruction and data caches, or unified, shared by multiple processors, or private. 37"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 46,
+      "chunk_id": "test_p0046_c0000",
+      "word_count": 26,
+      "text": "Memory Hierarchy Even when two different systems have the same number of levels or hierarchy, different use cases may mean different sizes for each memory. 38"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 47,
+      "chunk_id": "test_p0047_c0000",
+      "word_count": 84,
+      "text": "Locality, Locality, Locality Why does caching work? • Programs and data are naturally structured in convenient ways • Software engineering, compilation, and computer hardware, have evolved together • Consequently, memory accesses tend to follow predictable patterns of use and re-use • This is called the principle of locality, which caches exploit Temporal Locality Recently accessed items are likely to be accessed again soon: loops, data reuse. Spatial Locality Items near an accessed item are likely to be accessed soon: code without branches, arrays. 39"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 48,
+      "chunk_id": "test_p0048_c0000",
+      "word_count": 94,
+      "text": "Cache Basics Caches are too small to store copies of the entire address space; at any given time, some recently accessed things will be in the cache, other things will not. Each time the CPU (a) fetches an instruction, or (b) accesses data: • Look for it in the cache. • Is it there? That’s a cache hit • Deliver the desired item to the processor • Is it not there? That’s a cache miss • Copy the item from main memory into the cache • Deliver the desired item to the processor 40"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 49,
+      "chunk_id": "test_p0049_c0000",
+      "word_count": 60,
+      "text": "Hit and Miss Rate When cache accesses are faster than memory accesses, caches improve performance as long as enough accesses hit in cache. • It is not uncommon for caches to have a hit rate of >95%. • Instruction accesses are especially predictable; data accesses less so. hit rate = cache hits/memory accesses miss rate = 1 −hit rate 41"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 50,
+      "chunk_id": "test_p0050_c0000",
+      "word_count": 101,
+      "text": "Where are items put in the cache? The cache is a RAM; where should a particular item be stored in it? Where do we look for the item that we want? • Caching divides main memory into blocks (a.k.a. cache lines), each consisting of several consecutive data elements. • E.g., a typical cache line size is 64B. • When a miss occurs, the block containing the desired item is transferred from main memory. • Where the block goes is determined by the mapping function. Some mapping functions are simple; others are more complex, but result in a higher hit rate. 42"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 51,
+      "chunk_id": "test_p0051_c0000",
+      "word_count": 45,
+      "text": "Direct-mapped Cache Assume a cache size of n blocks, and m words per block. The simplest mapping function is direct mapping: • Every block in memory maps to a single block in cache • Memory block j goes in cache block (j mod n) 43"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 52,
+      "chunk_id": "test_p0052_c0000",
+      "word_count": 44,
+      "text": "Direct-mapped Cache Block size: m = 16B (16 words) Cache size: n = 128 blocks Main memory: 64KB →4K blocks Address size: 16 bits Memory block j goes in cache block (j mod 128) How many memory blocks map to each cache block? 44"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 53,
+      "chunk_id": "test_p0053_c0000",
+      "word_count": 54,
+      "text": "Direct-mapped Cache The 16-bit address is divided into three parts: word, block, and tag: • Word selects the appropriate cache column (1 of 16) • Block selects the appropriate cache row (1 of 128) • Tag disambiguates different memory blocks that map to the same cache block How many unique tags are there? 45"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 54,
+      "chunk_id": "test_p0054_c0000",
+      "word_count": 54,
+      "text": "Direct-mapped Cache When a block is stored in cache, the tag is also stored in the tag array. On an access, the tag for the requested/ word is compared with that in the tag array. Match? Hit! Miss? Replace block; update tag. What is the cache location and tag corresponding to address 2065? 46"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 55,
+      "chunk_id": "test_p0055_c0000",
+      "word_count": 73,
+      "text": "Valid Bit What happens when a cache block is accessed for the first time? The tag could match, but the data would be invalid. Each cache block also has a valid bit, initialized to ‘0,’ and set to ‘1’ whenever a block is copied into the cache. • For a hit to occur, valid must be 1. • Valid bits are reset under different circumstances, e.g., whenever a new program begins executing. 47"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 57,
+      "chunk_id": "test_p0057_c0000",
+      "word_count": 72,
+      "text": "Direct-mapped Cache The advantage of direct-mapped caches: simple (and fast) hardware maps memory addresses to cache blocks. The drawback of direct-mapped caches: multiple blocks may contend for the same location. • Newly requested blocks always overwrite blocks previously stored at a given location • If multiple frequently accessed memory blocks map to the same cache block, they will replace each other, resulting in more misses, and costly accesses to main memory 49"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 58,
+      "chunk_id": "test_p0058_c0000",
+      "word_count": 59,
+      "text": "Consider the following pseudo-code that sums an array v of 10 integers: sum = 0; for ( i =0; i <10; i ++) sum = sum+v [ i ] ; Assume the array is stored at address 0x00000000. Consider a 32B direct-mapped cache with a blocksize of 8B. How many cache hits and cache misses will be produced? 50"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 59,
+      "chunk_id": "test_p0059_c0000",
+      "word_count": 69,
+      "text": "Consider the following pseudo-code that computes the dot-product of two arrays of 10 integers: dp = 0; for ( i =0; i <10; i ++) dp = dp+a [ i ]+b [ i ] ; Assume a is stored at address 0x00000000 and b at address 0x00004000. Consider the same 32B direct-mapped cache with a blocksize of 8B. How many cache hits and cache misses will be produced? 51"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 60,
+      "chunk_id": "test_p0060_c0000",
+      "word_count": 62,
+      "text": "Fully-associative Cache With fully-associative mapping, a memory block can be placed in any cache block. • Blocks are only replaced when the cache is full • There is no block field in the address: only tag and word • Every cache block is searched simultaneously for a matching tag This is slower and more expensive, but achieves the highest hit rate. 52"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 61,
+      "chunk_id": "test_p0061_c0000",
+      "word_count": 45,
+      "text": "Fully-associative Cache Fully associative V Tag Data Mux Tag Word idx Address = 1 1 1 word cache line = 1 1 1 hit Mux 1 . . . ... V Tag Data V Tag Data . . . = 1 1 1 ... 53"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 62,
+      "chunk_id": "test_p0062_c0000",
+      "word_count": 72,
+      "text": "Consider the same code seen earlier that computes the dot-product of two arrays of 10 integers: dp = 0; for ( i =0; i <10; i ++) dp = dp+a [ i ]+b [ i ] ; Assume the a is stored at address 0x00000000 and b at address 0x00004000. Consider now a 32B fully-associative cache with a blocksize of 8B. How many cache hits and cache misses will be produced? 54"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 63,
+      "chunk_id": "test_p0063_c0000",
+      "word_count": 69,
+      "text": "Set-associative Cache With set-associative mapping, a memory block can be placed in limited number of cache blocks. k-way set-associativity: • Blocks are grouped into sets of k blocks • Memory blocks are directly mapped to a set • The tags of the k blocks are searched in parallel This strikes a trade-off between direct-mapped and fully associative caches, improving hit rate without the high cost of full associativity. 55"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 64,
+      "chunk_id": "test_p0064_c0000",
+      "word_count": 48,
+      "text": "Set-associative Cache V Tag Data Mux Tag Set idx Word idx Address Decoder . . . 1 1 1 = 1 1 1 word Set-associative V Tag Data cache line / block = 1 1 1 hit Mux 1 . . . ... cache set / row 56"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 65,
+      "chunk_id": "test_p0065_c0000",
+      "word_count": 76,
+      "text": "Every Cache is Set-associative Associativity determines the number of cache blocks in which a memory block may be placed. Assuming a cache with n blocks: • 1-way set-associative caches are direct mapped (there are n sets of one block) • k-way set-associative (e.g., k ∈{2, 4, 8, 16, . . .}, k < n) (there are n/k sets of k blocks) • n-way set-associative caches are fully associative (there is one set with n blocks) 57"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 66,
+      "chunk_id": "test_p0066_c0000",
+      "word_count": 72,
+      "text": "Consider the same code seen earlier that computes the dot-product of two arrays of 10 integers: dp = 0; for ( i =0; i <10; i ++) dp = dp+a [ i ]+b [ i ] ; Assume a is stored at address 0x00000000 and b at address 0x00004000. Consider now a 32B 2-way set-associative cache with a blocksize of 8B. How many cache hits and cache misses will be produced? 58"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 67,
+      "chunk_id": "test_p0067_c0000",
+      "word_count": 89,
+      "text": "Block Replacement Policies Block replacement (determining which block in the set to replace on a cache miss) is trivial for direct-mapped caches; a strategy for associative caches is needed, however. • Least-recently-used (LRU): hardware tracks the relative timing of accesses to each block in the set • First-in-first-out (FIFO): replacement rotates through blocks in the set • Random: a block in the set is chosen at random for replacement Each policy choice has pros and cons related to hardware complexity and resulting miss rate. See more possibilities here. 59"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 68,
+      "chunk_id": "test_p0068_c0000",
+      "word_count": 48,
+      "text": "Writes to Cache Depending on the organization of memory, writes to cache are handled in a variety of different ways. There are two commonly used policies: • Write-through: update the accessed block in the cache, if present, and main memory; • Write-back: only write to the cache. 60"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 69,
+      "chunk_id": "test_p0069_c0000",
+      "word_count": 44,
+      "text": "Write-through Write-through simplifies memory system design at the cost of using more memory bandwidth and energy: each write to cache results in a write to main memory. • Hit: write to both cache and main memory • Miss: write only to main memory 61"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 70,
+      "chunk_id": "test_p0070_c0000",
+      "word_count": 99,
+      "text": "Write-back A write-back policy reduces memory bandwidth on most writes, but increases the complexity of block replacment, and complicates memory system design in general, especially for multiprocessors. • Hit: write to the cache. Update main memory only when that cache block is removed from the cache. A dirty bit (or modified bit) is set to indicate cache block has been modified and is no longer identical to the block in main memory. • Miss: first copy the block containing the addressed word from main memory into the cache, and then write the new word in the cache block. 62"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 71,
+      "chunk_id": "test_p0071_c0000",
+      "word_count": 112,
+      "text": "Full caching example: Simplified N-body simulation N-body simulation (in 1D). Example of computing all the forces applied to all bodies (assuming every body has a mass of 1). The pos array contains the positions of the bodies while forces is the calculated force applied to each body. for ( i =0; i <8; i ++) { totalForce = 0; for ( j =0; j <8; j ++) { i f ( i ! = j ) { distance = pos [ i ] −pos [ j ] ; force = 1/( distance ^ 2 ) ; totalForce += force ; } } forces [ i ] = G* totalForce ; } 63"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 72,
+      "chunk_id": "test_p0072_c0000",
+      "word_count": 124,
+      "text": "for ( i =0; i <8; i ++) { totalForce = 0; for ( j =0; j <8; j ++) { i f ( i ! = j ) { distance = pos [ i ] −pos [ j ] ; force = 1/( distance ^ 2 ) ; totalForce += force ; } } forces [ i ] = G* totalForce ; } • Assume each element in the pos and forces array are 32-bit floating point values. • Furthermore, let us assume that pos starts at address 0x00004000 and forces at address 0x00008000. Consider a cache with the following characteristics: • Block size (a.k.a. cache line) size: 64bits • Cache size: 8 blocks • Number of ways: 2 • LRU replacement 64"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 73,
+      "chunk_id": "test_p0073_c0000",
+      "word_count": 23,
+      "text": "What is the content of the cache after execution? How many hits, misses? set 1st way 2nd way 0 1 2 3 65"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 74,
+      "chunk_id": "test_p0074_c0000",
+      "word_count": 59,
+      "text": "What is the content of the cache after execution? How many hits, misses? set 1st way 2nd way 0 1 2 3 Solution: set 1st way 2nd way 0 pos[0] pos[1] forces[0] forces[1] 1 pos[2] pos[3] forces[2] forces[3] 2 pos[4] pos[5] forces[4] forces[5] 3 pos[6] pos[7] forces[6] forces[7] Reads: 4 misses, 108 hits Writes: 4 misses, 4 hits 65"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 75,
+      "chunk_id": "test_p0075_c0000",
+      "word_count": 35,
+      "text": "What is the state of the cache after 2 iterations of the outer loop, if the cache only had 4 blocks? How many hits, how many misses? set 1st way 2nd way 0 1 66"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 76,
+      "chunk_id": "test_p0076_c0000",
+      "word_count": 61,
+      "text": "What is the state of the cache after 2 iterations of the outer loop, if the cache only had 4 blocks? How many hits, how many misses? set 1st way 2nd way 0 1 Solution: set 1st way 2nd way 0 pos[0] pos[1] forces[0] forces[1] 1 pos[2] pos[3] pos[6] pos[7] Reads: 23 hits, 5 misses Writes: 2 misses, 0 hit 66"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 77,
+      "chunk_id": "test_p0077_c0000",
+      "word_count": 57,
+      "text": "Split L1 Cache L1 is usually split into instruction and data caches; later levels are unified. • Harvard architecture: unified L1 would slow things down • Instruction and data access patterns are quite different • Instruction accesses are predictable: loops; basic blocks • Instruction accesses are read-only • Splitting L1 cache results in higher hit rates 67"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 79,
+      "chunk_id": "test_p0079_c0000",
+      "word_count": 71,
+      "text": "Secondary Storage In addition to memory, computer systems often have additional storage. • Non-volatile, long-term storage • Managed by the OS (not directly addressable by the CPU) • Two main technologies today: • Flash-based solid-state drives (SSD): e.g., in mobile devices and some laptops • Magnetic hard-disk drives (HDD): e.g., in workstations, servers • HDD are lower cost / bit at the moment, but this may change as technology evolves 68"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 80,
+      "chunk_id": "test_p0080_c0000",
+      "word_count": 81,
+      "text": "Magnetic Hard Disk Drives Hard drive drives consist of one or more magnetic platters on a common spindle. • Platters are covered with a thin magnetic film • Platters rotate on spindle at a constant rate (1000s of RPM) • Read/write heads, close to the surface, detect bits stored as a magnetic field in concentric tracks • The magnetic yoke and magnetizing coil in the head sense or change the polarity of the field on the surface of the platter 69"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 82,
+      "chunk_id": "test_p0082_c0000",
+      "word_count": 81,
+      "text": "Magnetic Hard Disk Drives Each disk is divided into concentric tracks, and each track into sectors. A cylinder is a set of tracks on a stack of disks; such tracks can accessed simultaneously without moving the read/write heads. • Data is written sector-by-sector (e.g., 512 B) • Formatting information (including track/sector markers) and error-correcting code (ECC) information is stored on disk • The file system is on disk, too: data structures that the OS uses to keep track of files 71"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 83,
+      "chunk_id": "test_p0083_c0000",
+      "word_count": 79,
+      "text": "HDD Access Time • Seek time: time required to move the read/write head to the proper track • Depends on the initial position of the head • Typically 5 to 8 ms • Latency: time to read addressed sector after the head is positioned over the correct track • On average, half the time for a full disk rotation Access time = seek time + latency • Flash access time is typically 35 to 100 µs (100x faster) 72"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 85,
+      "chunk_id": "test_p0085_c0000",
+      "word_count": 94,
+      "text": "Virtual Memory Physical memory capacity is almost always smaller than the address space size. • A large program, or many smaller concurrent programs, may require more physical memory than is available • Virtual memory uses secondary storage to hold data in excess of memory capacity (in “swap file” or “page file”) • Virtual memory is the lowest tier of the memory hierarchy • Magnetic disk (5 ms) is five orders of magnitude (105) times slower than SDRAM (15 ns) • Virtual memory must be carefully managed (by the OS) to limit disk accesses 73"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 86,
+      "chunk_id": "test_p0086_c0000",
+      "word_count": 95,
+      "text": "Virtual Memory • Programs are written assuming exclusive access to the whole address space • Processors access virtual addresses (logical addresses) • Virtual addresses must be translated into physical addresses • This works sort of like caching, but software (OS) managed: • When the requested data is in physical memory (hit! a valid translation exists), proceed like usual • When it is not (miss! there is no valid translation), the requested data must be moved from secondary storage to physical memory (replacing something else) • Fully associative mapping is used, e.g., with LRU replacement 74"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 87,
+      "chunk_id": "test_p0087_c0000",
+      "word_count": 88,
+      "text": "Memory Management Unit A hardware memory management unit (MMU) performs translation from virtual addresses to physical addresses. • The MMU maintains a table of translations from virtual to physical addresses • When no physical address exists for a given application and virtual address, an interrupt occurs (page fault), and the OS intervenes • The OS transfers the desired data from disk to memory using DMA (first copying some memory to disk, if physical memory is full) • The MMU is then updated to include the new translation 75"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 89,
+      "chunk_id": "test_p0089_c0000",
+      "word_count": 101,
+      "text": "Address Translation Virtual memory is organized into pages. • Pages are fixed∗size, often 2-16 KB • Pages are much larger than cache blocks • Disks have high access times, but bandwidth in MB/s • For translation, addresses are divided into two fields • Upper bits give the virtual page number (VPN) • Lower bits give the offset of a word within a page • Translation preserves offset bits, but replaces VPN with the appropriate page frame number (i.e., physical page number) • The page table (stored in main memory) keeps track of the mapping between virtual and physical page numbers 77"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 90,
+      "chunk_id": "test_p0090_c0000",
+      "word_count": 106,
+      "text": "Address Translation Virtual memory is organized into pages. • Pages are fixed∗size, often 2-16 KB • Pages are much larger than cache blocks • Disks have high access times, but bandwidth in MB/s • For translation, addresses are divided into two fields • Upper bits give the virtual page number (VPN) • Lower bits give the offset of a word within a page • Translation preserves offset bits, but replaces VPN with the appropriate page frame number (i.e., physical page number) • The page table (stored in main memory) keeps track of the mapping between virtual and physical page numbers ∗except when they’re variable size 77"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 92,
+      "chunk_id": "test_p0092_c0000",
+      "word_count": 91,
+      "text": "Page Table The page table stores all translations from virtual to physical pages. • The MMU stores the start address of the page table: page table base register (PTBR) • PTBR + VPN = address of the page table entry (PTE) for the given VPN • Each PTE maintains control bits (valid? modified?) • Each PTE also stores the page frame number if the page is in memory • Otherwise, it may indicate where on disk the page can be found • PTEs also track process information, read/write permission, etc 79"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 93,
+      "chunk_id": "test_p0093_c0000",
+      "word_count": 27,
+      "text": "How large is the page table? Assume a 4KB page size and a 32-bit address space. What is the size of the page table in memory? 80"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 94,
+      "chunk_id": "test_p0094_c0000",
+      "word_count": 106,
+      "text": "Translation Lookaside Buffer (TLB) The MMU must perform translation for each memory access (i.e., every fetch, every load or store). If each translation requires a references to the page table, this is slow! • When physical memory is large, the page table has many entries • It isn’t practical to store the page table in the MMU • The translation lookaside buffer (TLB) in the MMU caches recently accessed PTEs • The TLB is fully associative; on a miss, the full table is accessed, and TLB updated (e.g., using LRU replacement) • Split L1 caches? Two TLBs: one for instructions accesses, another for data accesses 81"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 96,
+      "chunk_id": "test_p0096_c0000",
+      "word_count": 92,
+      "text": "Page Faults • A page fault occurs when a virtual address has no corresponding physical address • The MMU raises an interrupt so the OS can place the appropriate page in the memory, and create the corresponding translation • The OS uses LRU to select a page frame to replace, writing the old frame to memory if necessary • Handling page faults takes a long time, requiring disk accesses! • Usually the OS selects another program to execute while waiting • The suspended program restarts later when the page is ready 83"
+    },
+    {
+      "doc_name": "test.pdf",
+      "page_number": 97,
+      "chunk_id": "test_p0097_c0000",
+      "word_count": 75,
+      "text": "Conclusions This set of lectures introduced how computer system memory is organized. We’ve looked at: • Memory technology: SRAM, DRAM, ROM, etc • Direct memory access (DMA) hardware that assists with large memory transfers • Caches for reducing the latency of memory accesses • Secondary storage: hard-disk drives, and solid-state drives • Virtual memory, which expands physical memory size using secondary storage Next we’ll look at how processors can be made faster with pipelining. 84"
+    },
+    {
+      "doc_name": "testresume.pdf",
+      "page_number": 1,
+      "chunk_id": "testresume_p0001_c0000",
+      "word_count": 188,
+      "text": "Jack Wang Montreal, Quebec | jackwang@gmail.com | 432-501-2342 https://github.com/jackwang1239 | https://www.linkedin.com/in/jackwang/ Education McGill University Expected May 2027 Bachelor of Engineering, Computer Engineering Coursework: Introduction to Software Systems, Algorithms and Data Structures, Probability and Statistics for Engineers, Digital Logic, Model-Based Programming, Fundamentals of Software Development, Differential and Multiple Integration Calculus, Discrete Math, Ordinary Differential Equations for Engineers Technical Skills Programming Languages: Python, Java, HTML Projects AI Powered Flappy Bird:  Developed a fully functional Flappy Bird game using Pygame  Implemented the NeuroEvolution of Augmenting Topologies algorithm to automate gameplay  Trained the AI through process of evolution and selection Handwriting Recognition:  Developed an AI model to recognize handwritten letters and numbers using TensorFlow’s Convolutional Neural Networks (CNN)  Collected and loaded dataset of handwritten characters for processing, training, and testing  Implemented a CNN tailored for image recognition tasks  Applied techniques such as dropout to prevent overfitting  Used Tkinter as a whiteboard for taking live testing data McGill Course Prerequisite Checker:  Scraped data off McGill’s website to determine prerequisites of certain classes  Implemented a n-ary tree to traverse and find prerequisites of classes"
+    }
+  ]
+}

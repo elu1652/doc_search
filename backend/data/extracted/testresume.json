@@ -1,0 +1,13 @@
+{
+  "doc_name": "testresume.pdf",
+  "total_pages": 1,
+  "extracted_pages_count": 1,
+  "pages": [
+    {
+      "doc_name": "testresume.pdf",
+      "page_number": 1,
+      "char_count": 1447,
+      "text": "Jack Wang Montreal, Quebec | jackwang@gmail.com | 432-501-2342 https://github.com/jackwang1239 | https://www.linkedin.com/in/jackwang/ Education McGill University Expected May 2027 Bachelor of Engineering, Computer Engineering Coursework: Introduction to Software Systems, Algorithms and Data Structures, Probability and Statistics for Engineers, Digital Logic, Model-Based Programming, Fundamentals of Software Development, Differential and Multiple Integration Calculus, Discrete Math, Ordinary Differential Equations for Engineers Technical Skills Programming Languages: Python, Java, HTML Projects AI Powered Flappy Bird:  Developed a fully functional Flappy Bird game using Pygame  Implemented the NeuroEvolution of Augmenting Topologies algorithm to automate gameplay  Trained the AI through process of evolution and selection Handwriting Recognition:  Developed an AI model to recognize handwritten letters and numbers using TensorFlow’s Convolutional Neural Networks (CNN)  Collected and loaded dataset of handwritten characters for processing, training, and testing  Implemented a CNN tailored for image recognition tasks  Applied techniques such as dropout to prevent overfitting  Used Tkinter as a whiteboard for taking live testing data McGill Course Prerequisite Checker:  Scraped data off McGill’s website to determine prerequisites of certain classes  Implemented a n-ary tree to traverse and find prerequisites of classes"
+    }
+  ]
+}
